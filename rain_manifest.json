@@ -1,0 +1,2635 @@
+{
+  "alps": {
+    "attribution": [
+      "GeoSphere Austria (CC BY 4.0, https://doi.org/10.60669/6akt-5p05)",
+      "Quelle: MeteoSchweiz (CC BY 4.0)",
+      "Radar-DPC (CC BY-SA 4.0)",
+      "Deutscher Wetterdienst (GeoNutzV)",
+      "Open-Meteo (CC BY 4.0)"
+    ],
+    "blend": {
+      "box": 17,
+      "feather": 24,
+      "mask": "alps_countries.bin.gz",
+      "mask_sha256": "b5450cf0526bc8896548aa746413389cf155cea09014f88031810654510a7b36",
+      "origin_bits": {
+        "dpc": 4,
+        "inca": 1,
+        "model": 16,
+        "radar": 8,
+        "rprelimd": 2
+      },
+      "passes": 3,
+      "shift": 24
+    },
+    "built": "2026-12-12T09:55:57+00:00",
+    "licence": "CC BY-SA 4.0",
+    "rain": {
+      "days": [
+        {
+          "bytes": 92459,
+          "date": "2026-11-12",
+          "file": "alps_rain_20261112.bin.gz",
+          "inputs": {
+            "dpc": "2bd91e84e1ef22f62bcc5d50d1cd8367bd0b88f9a4a43cd159a0077743e75bab",
+            "inca": "1301fc36171f321c3e6c346d33389dd6962449bf0e57076d1827471ea138f003",
+            "model": "29ab5ed3b206817677df88ff0837cb924f1dba427d2aae7e09e24332825b465e",
+            "radar": "f88ac0a5fb622fa05c8864e288a2b58ae978154d006a4beacce4a256f2b1215c",
+            "rprelimd": "5250d40b5c5af20eaeac26068c45f01697e23ae08b46b13605fdfb79f263f12d"
+          },
+          "max_mm": 73,
+          "origin": {
+            "bytes": 9620,
+            "file": "alps_origin_20261112.bin.gz",
+            "sha256": "65096727304433be78f09a02c5c9584546c109f07e23d32b3f350f388f0f8272"
+          },
+          "sha256": "00bbe20b91bd70841b369d45a4a55b0f20025844ed25e4d75b920339bf6745c2",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 68406,
+          "date": "2026-11-13",
+          "file": "alps_rain_20261113.bin.gz",
+          "inputs": {
+            "dpc": "425fd55d53701cb87d89a305c2c08b0fc0fee0e826ca3540a399f5e3d5156689",
+            "inca": "1ee93f395b93b9a6781bdf845985844e2b9548e8b1d747740a0f24ebaad73b93",
+            "model": "40a939002a19f02735161dea406879f20ff94fac0ba52348a027a41fd28f01e2",
+            "radar": "d33e0dfcf6da52d5e1b329850ce47439a05a23b82d32ac04aae542842f7c8868",
+            "rprelimd": "29945fc017b51b225414051e3bd3a84e276f031422059deadf5ab1b3ebf4cf6b"
+          },
+          "max_mm": 45,
+          "origin": {
+            "bytes": 9715,
+            "file": "alps_origin_20261113.bin.gz",
+            "sha256": "4097ecf9b9f0227342ef157f8ed6a64f54834de852885a603de8a1dae154cca6"
+          },
+          "sha256": "dd69e33855e50976cb46559ba229b67ceaca8a20e6d6b88cb1bf764ae96d42a8",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 9564,
+          "date": "2026-11-14",
+          "file": "alps_rain_20261114.bin.gz",
+          "inputs": {
+            "dpc": "e19ff261f0948a0c0125b429e826d075dcf8ebc49d10200f9f9f28a52ae44d70",
+            "inca": "927c0c8b489e7140f590fe22986cd16af1e29d84372f9402a880846d4d1bb4a0",
+            "model": "4ec913e2a6a1a35fced80ba61141743bd33ea3e9ea6964fdb118167d0b423d92",
+            "radar": "3c699a9bca3b74ae22673c5671ea7d30aba5dc5dbd42d84e1b10c399f242c117",
+            "rprelimd": "3188ff8a9124a118ccda884a8b9f710300c9435b3ad2a8ad2301e195ec7f51b0"
+          },
+          "max_mm": 20,
+          "origin": {
+            "bytes": 9768,
+            "file": "alps_origin_20261114.bin.gz",
+            "sha256": "39326d355b978cbceb080071e7aa847f08ebb66ac99ddbbce88f7f13c6adf6e1"
+          },
+          "sha256": "bf1b8179d644f4fc427239cae98b64fc61b6febcfecb196ad5df74825b370196",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 27213,
+          "date": "2026-11-15",
+          "file": "alps_rain_20261115.bin.gz",
+          "inputs": {
+            "dpc": "ddb2dea8d15bd9d0cf35d6b51f6b4f09bea8faaf9d831dbac31501c34ee0ef40",
+            "inca": "d4f34a35074f77e003290d62734f3c06e7fd341733aa70dda03107112aaacccc",
+            "model": "5d53ba59cb0fa6d28b6babd641506a5dab0c4ec8db89e1ff8a2916d471de0f46",
+            "radar": "6c610ed76cbb04713beaaf9121db22960cff37d198f1daa79a29f186093e3fe3",
+            "rprelimd": "11c073b3c8bf656451f261c9c213122e58ebf3ac3723d1354f9e9f0cb2251217"
+          },
+          "max_mm": 30,
+          "origin": {
+            "bytes": 9643,
+            "file": "alps_origin_20261115.bin.gz",
+            "sha256": "8e3655c458aeed8f874f58736b7ff19cbeed751eb47573eace7fbcab086c703d"
+          },
+          "sha256": "e76733b946e43794d5dac10f4485b2ea3425e2975a779b14bd2647d0996a46c4",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 36356,
+          "date": "2026-11-16",
+          "file": "alps_rain_20261116.bin.gz",
+          "inputs": {
+            "dpc": "c5fcbc263300fde5f7c76cf4ac14dad35ede0e5b823b3dd8c70de0ce420252a1",
+            "inca": "9649dbcae9f23ad947f4766170a08a1f33a443ea12c6ca9e453938c40d012780",
+            "model": "d3fb0a06486c3bd7f102b16f2304b5ef52d16e19ff68f07f446a9b97e2d62db3",
+            "radar": "9eee4026e3aeabf9e1c034f2a03d40693dd2969cfcde3c9cf6518156fa20a29b",
+            "rprelimd": "171ffd7db650920cc576a7e8648c71f09dc2e3f41edb82582799376836948bc5"
+          },
+          "max_mm": 36,
+          "origin": {
+            "bytes": 9668,
+            "file": "alps_origin_20261116.bin.gz",
+            "sha256": "6e6d29fae34c7e613741ab5321f40558e14f51cba5768079b1230a672412e43f"
+          },
+          "sha256": "693c9b5c8a5dd04fa46028e66671173dc36147bff347d5fa8490d2f364f9b1ff",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 61437,
+          "date": "2026-11-17",
+          "file": "alps_rain_20261117.bin.gz",
+          "inputs": {
+            "dpc": "55e75b6da0129729a12438fe31dd019c5d87d5c6533cecee20bf597a9eddd79d",
+            "inca": "ba28982ac580b59b0c65663a6bd43a9046af9b0c74e61fd4995417b2b7431160",
+            "model": "2bf4b54c849a9d1a9c3e97cd7cad7771af2117d40b5aa778db5e2b65493b017a",
+            "radar": "6d9cbab53fb87b850f738b414ce0c8da319288c43a3b6012a54d1bc3be146af0"
+          },
+          "max_mm": 63,
+          "origin": {
+            "bytes": 7868,
+            "file": "alps_origin_20261117.bin.gz",
+            "sha256": "1a83ed9757370b6d5700b8b8fb7d506ae5f3015c39596f0b2600e4bae7743a6d"
+          },
+          "sha256": "2fce753b566329ab08d5e439045650bc144307951c8712f9ce310c40e7c3bcc2",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 54777,
+          "date": "2026-11-18",
+          "file": "alps_rain_20261118.bin.gz",
+          "inputs": {
+            "dpc": "93199422f5e7645e926ac1c04870ed5cf12a75e2e272a2d1c4d801c0422c71cc",
+            "inca": "99981ab9a83b2510405c81e8f697a1c42bf7790fa6d9cb1dcbbff5ab836879d4",
+            "model": "97289ce368ee417926d956f17c0bcf0a699f262c9de15d4a6f48ba37c3af5404",
+            "radar": "f2c25f770a6d53e478d81d285703708d0647e4591ec18f5e8969a8cbcf125270",
+            "rprelimd": "61f08f8fc0554ab7acc66298603d69d7e8bd755c261717ffcb72a71af024d96b"
+          },
+          "max_mm": 64,
+          "origin": {
+            "bytes": 9620,
+            "file": "alps_origin_20261118.bin.gz",
+            "sha256": "65096727304433be78f09a02c5c9584546c109f07e23d32b3f350f388f0f8272"
+          },
+          "sha256": "25f77edc697fcf53f5dbbd8d67ecffe1ddf3d186051a2eae9eb744f52d15e261",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 88634,
+          "date": "2026-11-19",
+          "file": "alps_rain_20261119.bin.gz",
+          "inputs": {
+            "dpc": "3196e321d97a6135dc9c3dbfe72ebe009a258a36f72e297c1757ad646ca6339d",
+            "inca": "522bce133f8139ed6109e0f3f1d6b054d94af5d2555e372ecb38f8e53bbe6a6a",
+            "model": "99bb093a6b362ae092d78dc0b82f7bbbc332372bdb5cbac12bb7f0435f096b59",
+            "radar": "8033a23572877e15e1f9c45a89aacfe31584d5f3e415cbd46286bd46a5b2fe7a",
+            "rprelimd": "4fc4fb8d7bb196f6cc2eadd43d715d4219f317476233bad992caedcb90208d8c"
+          },
+          "max_mm": 72,
+          "origin": {
+            "bytes": 9620,
+            "file": "alps_origin_20261119.bin.gz",
+            "sha256": "65096727304433be78f09a02c5c9584546c109f07e23d32b3f350f388f0f8272"
+          },
+          "sha256": "18cf45bc2defde57b403a3d26112dfc968aa6869a220e3342089011232fbed39",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 49774,
+          "date": "2026-11-20",
+          "file": "alps_rain_20261120.bin.gz",
+          "inputs": {
+            "dpc": "51d3d451157f007163a24f96ff35057267188a6404a089c80a5c356ac99a75e7",
+            "inca": "3a4b642bf59f6a1fff3f3d83aa7b276fddf6c4893645f68cc5f36d9c95bb499c",
+            "model": "c08aa22984083a27b3298ee1b6ea32ad15515915d8379a5a75ea37b900a80f7d",
+            "radar": "c968b90b74795d5ff9db0f4cc9be393f0472f1f04dd21bb167c0f5fa750685d4",
+            "rprelimd": "4267ab93ada13c28d458e86e56f795d4601ffc13c507eaafa56bf917955dbef4"
+          },
+          "max_mm": 50,
+          "origin": {
+            "bytes": 9620,
+            "file": "alps_origin_20261120.bin.gz",
+            "sha256": "65096727304433be78f09a02c5c9584546c109f07e23d32b3f350f388f0f8272"
+          },
+          "sha256": "cb546e2f318ff0928da9985d9e01fd45ed95d9ddc35376975e8b464c3a93161e",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 43970,
+          "date": "2026-11-21",
+          "file": "alps_rain_20261121.bin.gz",
+          "inputs": {
+            "dpc": "eef4b285c152d71c56b528721e6138dd85966b5c6cf586fca2adb1fdbbb89b3d",
+            "inca": "65f548fec0e4f565a7ad957635eb27de8d3e9e86059c3b8fad4284079a7e9070",
+            "model": "ef0568cf36cb6c24b85ff6ce2e2f76eb70cb45efacf0a1a0f7c20617bb5b76e9",
+            "radar": "980dace1e65f29a68b70ffa60be7eb0295f2f1640b203cab7e01fd0b8efd54ce",
+            "rprelimd": "d457c024ea89326ec5f78e27556c889dcf3f6350aea6aa3fcaf645a165f7ca3c"
+          },
+          "max_mm": 29,
+          "origin": {
+            "bytes": 9620,
+            "file": "alps_origin_20261121.bin.gz",
+            "sha256": "65096727304433be78f09a02c5c9584546c109f07e23d32b3f350f388f0f8272"
+          },
+          "sha256": "5486e64d4d411b98805445926573bdf10f9c8c486cb3c64129562afcf21008b3",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 71550,
+          "date": "2026-11-22",
+          "file": "alps_rain_20261122.bin.gz",
+          "inputs": {
+            "dpc": "7d5d593ae306aded4eaac866cc66f5a45c59895243184e1e773b6944f25acb31",
+            "inca": "9684a4578a8732eb1b1a7c868dd02d00257f0b1d6732279e723cbc7d244d557a",
+            "model": "4141af83d44baaf3502a8f4d84a804879bfa3fd0805bb92ed0504a7296c4277d",
+            "radar": "da7d4e0f501e47bfd96f4bfba592ec297a8a09891974e910bd9a6a305ad06af5",
+            "rprelimd": "4be46f48b418a4e106bd5d41257d64dfeb8d8306695e7a88d24a3b939c6203ef"
+          },
+          "max_mm": 124,
+          "origin": {
+            "bytes": 9643,
+            "file": "alps_origin_20261122.bin.gz",
+            "sha256": "8e3655c458aeed8f874f58736b7ff19cbeed751eb47573eace7fbcab086c703d"
+          },
+          "sha256": "e0e1e01cc121e985d9a587445261a031991caffac55e8c4d15286b949d0e0403",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 34012,
+          "date": "2026-11-23",
+          "file": "alps_rain_20261123.bin.gz",
+          "inputs": {
+            "dpc": "85e50c159de769a9ecf268f12a4bffc517b3d36f9fba5b60e6dfadd315fd8e08",
+            "inca": "83737debdf8c85678d18524c26a320fc2a78d7dc127aea530bb7a39b7dc33bb5",
+            "model": "1a782a95b05c216cef5a4ccd61d43a6d65246aa2199ca14120f8ddd6e099ba9c",
+            "radar": "9fdb5d6a8604a0ab9b7b7ba8187be723fad00524ac55f0f71b49770e9bcbfe1e",
+            "rprelimd": "edf99083e0c64f44a3368e652d2deeb6ebcbcf2c52883e2bf84ee1cf5b71f7a9"
+          },
+          "max_mm": 41,
+          "origin": {
+            "bytes": 9643,
+            "file": "alps_origin_20261123.bin.gz",
+            "sha256": "8e3655c458aeed8f874f58736b7ff19cbeed751eb47573eace7fbcab086c703d"
+          },
+          "sha256": "e42f770d08137c47e479c368d67992841abbffdb421dd24a9a6f1b23c48ae565",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 16561,
+          "date": "2026-11-24",
+          "file": "alps_rain_20261124.bin.gz",
+          "inputs": {
+            "dpc": "b40ed519c6604545dcc5ce634af8c890cb70fd701cd37dddca2f1dc5cbf32525",
+            "inca": "f056537369563cf543f816c784da949fb20ae61da57c890213cd81b53dc24246",
+            "model": "67fb2d081531bf45ea4471879b7a1cf21c9e105096c4890bfa6c014b316c36eb",
+            "radar": "b68f715c785290a9ae012c593d134a85f9e83f46e77f93f4c9c726be3a41952b",
+            "rprelimd": "68c72ea07824dc992acc6f27194a11ca6f7a26722ba3102a599e25b5acc493af"
+          },
+          "max_mm": 21,
+          "origin": {
+            "bytes": 9728,
+            "file": "alps_origin_20261124.bin.gz",
+            "sha256": "f3820e6a5e211dde5f082beba732ebb3ebb2869f2404b490c15e176024629a40"
+          },
+          "sha256": "47b260941941de55550f66b4ef079cc7b8cc431e4843138e67623a127e6432b1",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 46005,
+          "date": "2026-11-25",
+          "file": "alps_rain_20261125.bin.gz",
+          "inputs": {
+            "dpc": "ca0b6937fb8ea64b9785ea206f749a9bc86b0322b6d3a928b3e7fd697ede0278",
+            "inca": "b7d5d47f220f5e10d58adfa0392d6304ac9ba501263cabeb2d76da018a32cc98",
+            "model": "3df89eef99d7c00d16938aa6951afaf4ec144c0b83320caf93dc6ce275e14adc",
+            "radar": "36da61766e72c4e2a2aeb8b4d3be11a3cebe04fdf984889b4d6f8d726b352075",
+            "rprelimd": "b4ecf8328f4a22757aba4ab7f211440acb7a3db988dc4e4127daeb16150ff3bd"
+          },
+          "max_mm": 35,
+          "origin": {
+            "bytes": 9643,
+            "file": "alps_origin_20261125.bin.gz",
+            "sha256": "8e3655c458aeed8f874f58736b7ff19cbeed751eb47573eace7fbcab086c703d"
+          },
+          "sha256": "9e010f2f1763619b41198ab2f32f1afe12042feabbffaf682372fbf341c5f383",
+          "valid_percent": 82.4
+        },
+        {
+          "bytes": 93141,
+          "date": "2026-11-26",
+          "file": "alps_rain_20261126.bin.gz",
+          "inputs": {
+            "dpc": "86fc601078006827bacf3489678505cbdf807d2eca0dff88785b11600c776365",
+            "inca": "b6c4953177448d63271ef17494a03005d412ae8c86bcb7875b741fc38353218a",
+            "model": "2adf7a2a257269fed1fe71c2404f8810a62f76fc6dc98e60e52a48f0e875b56a",
+            "rprelimd": "fca6f07f04dedfeadc64d7f36479f3ab5d513509e59fa17cabf3c3c5da981794"
+          },
+          "max_mm": 70,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261126.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "f97f5ebf04a13320a3eef87f4029e5c5f6a22180bc9fdc5f14f8dae76a135d30",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 13359,
+          "date": "2026-11-27",
+          "file": "alps_rain_20261127.bin.gz",
+          "inputs": {
+            "dpc": "2081c618e1b6895d17a26c5f9e756dcccd09dab34559b2f265016da7cb7afa27",
+            "inca": "91c571e6bae607512c8d9b2065161337bab294c39b0076b1162e363627298544",
+            "model": "c05892008d6f5168bc52dcf23ac67d0cbe716514376c39c01728d27ecfa10df4",
+            "rprelimd": "bd73b3210947aff208ee0af66e9699397d7181be326a52e08a904807da755c70"
+          },
+          "max_mm": 30,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261127.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "6aed7002e3693215d50a54747f0ac7ebdfbe2ce74cb71de7d3777b06e7aabb2f",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 5056,
+          "date": "2026-11-28",
+          "file": "alps_rain_20261128.bin.gz",
+          "inputs": {
+            "dpc": "c72c3c3d6d2f3d915b0e2c2ec101b503e747661218fbb457b3d17d914f7c2d7d",
+            "inca": "fef5cea0005228d4d1f172e0c59057d89bc1468c1d4775def7143515ca30d4ac",
+            "model": "965f075cc9e857240d800196ef1b762d5cfce50674aa82dd86a5f6ee82aaa940",
+            "rprelimd": "64729f2c304c0345be53e973bf979be431d65e995c8148dae0f3d66ecf17b47a"
+          },
+          "max_mm": 11,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261128.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "f77d99be89d68cc244a841522c10574b5eefded36c56a27be7cb8af5ddfa8ea4",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 8957,
+          "date": "2026-11-29",
+          "file": "alps_rain_20261129.bin.gz",
+          "inputs": {
+            "dpc": "df37ce50fee1f7239ae165f12419e2db7d7dd7ced8a2e4fd03a83acade42eed4",
+            "inca": "43ae900c556f330547875a5cfb18c1081d4e78c6d0d54e7d80b46db9d8a00ade",
+            "model": "635018d1f796e0bb09772a85505da32048111c407d745cb621dd8c5c72721aa2",
+            "rprelimd": "e39751fcc016fa8eae975c69fc64d8e8929eb36c0f2a428008b1dd36b80f9841"
+          },
+          "max_mm": 7,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261129.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "6f4192674f590708efef5d2169565dc63621b450c7a4c2fa5e325100a52bfcae",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 10598,
+          "date": "2026-11-30",
+          "file": "alps_rain_20261130.bin.gz",
+          "inputs": {
+            "dpc": "43b74bb2dbfb2691e8d212a58345aaa3d204eedb2ddda3673bf8e6c20b7847c8",
+            "inca": "dafd0702ff8d837e969a223c33411652bf6da33429afbf8235fcfa5f5ab5c9c1",
+            "model": "ae5f53d625a05b13939bb522aea6cd8a47231063029b4ff736a2c86a039d071d",
+            "rprelimd": "219867b9e15aa57de5aa109cec06e1f6cd382cee8e139fca26e6db5b847e9c74"
+          },
+          "max_mm": 25,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261130.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "de2b9566789189ae1b7f0ca15d9d4806c38f324569ebec581543aea389e44454",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 2897,
+          "date": "2026-12-01",
+          "file": "alps_rain_20261201.bin.gz",
+          "inputs": {
+            "dpc": "557244d66d5fd409183f14e7cdcadf636a11cde773cec345ba7a4880ed751c28",
+            "inca": "48d37c3fbbdd13f061462bb44fe4d94bcde595196363e02e545445ea40edb1bd",
+            "model": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+            "rprelimd": "95e90436c351c9811b4c4f9f855899f626d32e9946f755c8dd5a8d658ebec601"
+          },
+          "max_mm": 6,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261201.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "df66a944031d055fb4a738b9a05292804c8a869588ad88ffccf29083ab5af9e6",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 3300,
+          "date": "2026-12-02",
+          "file": "alps_rain_20261202.bin.gz",
+          "inputs": {
+            "dpc": "e3463f862abc4f6d673bdee05238fbbb02dfd9f8e338dabb89c9cb4f40a2f9f7",
+            "inca": "3dbe0b2581bc361bbc6e1d2454b0cbfd30de9fecff8f2eb512c8ffc7b8926530",
+            "model": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+            "rprelimd": "9139fc231225213cffc28bad30944de6aaf6454758fe4caf7adaa915c1383f62"
+          },
+          "max_mm": 8,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261202.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "68251c493a2242f198d743c7294c3c609a1ac2b9f07159701e99d9204d2def03",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 6865,
+          "date": "2026-12-03",
+          "file": "alps_rain_20261203.bin.gz",
+          "inputs": {
+            "dpc": "58bbfbbb78bbc855d1acd5f8e4a838eff1ca5248790f358e2a3881319f8f2da9",
+            "inca": "2e4cc01e2ae0d9304b56c108e032ee996330e30c14ec28c2d64a2f3a784ff334",
+            "model": "9b485311828bf75805a61e65759eefd80134e5aaab594c7e83c207315cd7e09d",
+            "rprelimd": "71e38084f4cb20eae5f03282823bdb31db92247b1745de01c7f3766854f9562a"
+          },
+          "max_mm": 12,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261203.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "ffdcd3ce7c628756de225fbacc9a787a01ddf0c5adc43f843daca904d613ab07",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 2662,
+          "date": "2026-12-04",
+          "file": "alps_rain_20261204.bin.gz",
+          "inputs": {
+            "dpc": "1a4196bb362749166fc5bbab2d364714b146b4913ebf1ff24d6c4855a0708ad1",
+            "inca": "7ec8f5ed701c329b944975ebb0ac319bcb999c958d6537f922802ec67bf4419b",
+            "model": "edbfb4464c298260773052476e4ae76bf75d5dd515129f5faf0fa22e889be232",
+            "rprelimd": "3008b3bebf1237d44807cdd3fa770b321fd4e21c2e2d356273bc43f7893e5805"
+          },
+          "max_mm": 9,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261204.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "9ebe57a6cabeefc0be3f42fbbca5876d66c582c54f9a415342b84452f2078af9",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 1755,
+          "date": "2026-12-05",
+          "file": "alps_rain_20261205.bin.gz",
+          "inputs": {
+            "dpc": "712ea5a4b936e580c4415387be9e3a1fb4ac8b5b964a14898f4b39927046c5ee",
+            "inca": "c56aa8fc820d370200ea6a5e7bf076c13d7d64b6a18130fb492451a3c29b5b1c",
+            "model": "5b747d678c1d7e4822896e290611d260249bfeba37a1eea8c406485f0dd3ef65",
+            "rprelimd": "a1c143f06de80d4bcea8fda8a3ff7aab54f05c9225d238e8ceb788e2d83d1a3d"
+          },
+          "max_mm": 2,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261205.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "83b939bd29789c76072e1247c8ec600ccee3e6427113d4e3cd3f63c8914e471e",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 1779,
+          "date": "2026-12-06",
+          "file": "alps_rain_20261206.bin.gz",
+          "inputs": {
+            "dpc": "e12e62d002706c7cb316c1ff27109182ae8cbbe35820ab876d97bcc7fe583624",
+            "inca": "6d55df8f573d0573ff7dc8c00a00b0d6494233170ea73354c5f198341c403de8",
+            "model": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+            "rprelimd": "a1c143f06de80d4bcea8fda8a3ff7aab54f05c9225d238e8ceb788e2d83d1a3d"
+          },
+          "max_mm": 2,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261206.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "17a8241c18cac14545b29d931daefb6139e8806b32ab4bbc79d34dfcb56b7a9e",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 2196,
+          "date": "2026-12-07",
+          "file": "alps_rain_20261207.bin.gz",
+          "inputs": {
+            "dpc": "feb986e0810999ffa73990423fbee60a0ecb9e24d126a244d5b7ffedfc1e1192",
+            "inca": "b1988cb6c8882ed780a0d1dcba6970014e9a092e0f40b2375fe47d97e220bde9",
+            "model": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+            "rprelimd": "a1c143f06de80d4bcea8fda8a3ff7aab54f05c9225d238e8ceb788e2d83d1a3d"
+          },
+          "max_mm": 26,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261207.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "49cfd8e89b4b2ab4b4126d0d12a1f21453aec36a94a86da27efd073e1b243380",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 15424,
+          "date": "2026-12-08",
+          "file": "alps_rain_20261208.bin.gz",
+          "inputs": {
+            "dpc": "32c9eea37dc59c9a08c7167a4717d031b655da7de4f1764691f2d44131ad56ab",
+            "inca": "6dea0336f9588d2dd748934f810ba307ce136ca581824b16cc89f338bcf59e85",
+            "model": "5c59b5d6a399f1f9223bc801380a89cf6f1d78d9ef193ec85ce264c44d8d2bc9",
+            "rprelimd": "2862e72e1adf00a3e8802171d5a4482c77ad9562b6a699e56e5a71f6c93146f9"
+          },
+          "max_mm": 8,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261208.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "4c7b9e77952f0aa4038c77d24edc2aa27ffd62a278a69254cc8a3e21a28515f1",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 61813,
+          "date": "2026-12-09",
+          "file": "alps_rain_20261209.bin.gz",
+          "inputs": {
+            "dpc": "9810697c89bc737d9045c0bcdf05c28bb1332ba94d7dd0cecbc5e994688f60a4",
+            "inca": "c09605e811ac96bee3e031c77f6cfd0ff5c88af1f421e2b2c182a57195ee7c6a",
+            "model": "c9e8ffe35ab17b5aa2a7e60b00ce32e368d41e3992dc0610fa26a52740da3cdb",
+            "rprelimd": "edd133f9ad061c069e50ba40009b2064bb0b51d68e36851637fa8ee233b1014f"
+          },
+          "max_mm": 43,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261209.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "a978f946f4e206ebeb6ec9311e5607397e990981de52f6d22c947b8a2fb12f88",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 85657,
+          "date": "2026-12-10",
+          "file": "alps_rain_20261210.bin.gz",
+          "inputs": {
+            "dpc": "87176d3947270bd63b14f961f645b6b43f71c314290a1ef583ff7918eda5e3d9",
+            "inca": "d7c435636e3dd89462258c133fc8429355668eb274520f1b8f4a8e7a3d9909f9",
+            "model": "3de34bbd1e6ae291cbc9ee77e09b5d24c118ea9f9b2516c49456a66dad87b4e9",
+            "rprelimd": "4ebdcea299ad9d715a134d649876e47d938bbb3d63d93de277747cb4dc657e50"
+          },
+          "max_mm": 80,
+          "origin": {
+            "bytes": 8810,
+            "file": "alps_origin_20261210.bin.gz",
+            "sha256": "40df70dddbad1acc844946aba4b54842259b971f32eede15e982670a145d4310"
+          },
+          "sha256": "d13a9f70fbbe40b81f93bf1b5b8c9085322ba0f5d36cd236f27f4261c63c5be5",
+          "valid_percent": 82.2
+        },
+        {
+          "bytes": 68605,
+          "date": "2026-12-11",
+          "file": "alps_rain_20261211.bin.gz",
+          "inputs": {
+            "dpc": "2c5a80bdd193ba278918eed97d02705103da66a4eb972d33598af2395fc7f687",
+            "inca": "4758fe0bde1bbd1c7ade099c3858d8e5db7f11361ba9c381f375409928085268",
+            "model": "70930d020470417e0e1f0aed814eb73e90abbfebfea55ce7979afb01f1768922"
+          },
+          "max_mm": 65,
+          "origin": {
+            "bytes": 6788,
+            "file": "alps_origin_20261211.bin.gz",
+            "sha256": "975ee0a13f078f4f7fa6c9fd0e16f7ade766654b247b5b277dc15a5efe557766"
+          },
+          "sha256": "850208e826ac7f9ae1c81ed1f8404b85cac22285c5114e1441bda479e49cfa69",
+          "valid_percent": 81.3
+        }
+      ],
+      "east": 17.200806,
+      "height": 576,
+      "north": 49.1,
+      "south": 45.596024,
+      "west": 5.9,
+      "width": 1258
+    },
+    "sources": {
+      "dpc": {
+        "days": [
+          {
+            "bytes": 61322,
+            "date": "2026-11-12",
+            "file": "it_rain_20261112.bin.gz",
+            "max_mm": 106,
+            "sha256": "2bd91e84e1ef22f62bcc5d50d1cd8367bd0b88f9a4a43cd159a0077743e75bab",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 52012,
+            "date": "2026-11-13",
+            "file": "it_rain_20261113.bin.gz",
+            "max_mm": 103,
+            "sha256": "425fd55d53701cb87d89a305c2c08b0fc0fee0e826ca3540a399f5e3d5156689",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 7296,
+            "date": "2026-11-14",
+            "file": "it_rain_20261114.bin.gz",
+            "max_mm": 7,
+            "sha256": "e19ff261f0948a0c0125b429e826d075dcf8ebc49d10200f9f9f28a52ae44d70",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 17148,
+            "date": "2026-11-15",
+            "file": "it_rain_20261115.bin.gz",
+            "max_mm": 18,
+            "sha256": "ddb2dea8d15bd9d0cf35d6b51f6b4f09bea8faaf9d831dbac31501c34ee0ef40",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 18735,
+            "date": "2026-11-16",
+            "file": "it_rain_20261116.bin.gz",
+            "max_mm": 18,
+            "sha256": "c5fcbc263300fde5f7c76cf4ac14dad35ede0e5b823b3dd8c70de0ce420252a1",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 33194,
+            "date": "2026-11-17",
+            "file": "it_rain_20261117.bin.gz",
+            "max_mm": 62,
+            "sha256": "55e75b6da0129729a12438fe31dd019c5d87d5c6533cecee20bf597a9eddd79d",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 28155,
+            "date": "2026-11-18",
+            "file": "it_rain_20261118.bin.gz",
+            "max_mm": 26,
+            "sha256": "93199422f5e7645e926ac1c04870ed5cf12a75e2e272a2d1c4d801c0422c71cc",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 68203,
+            "date": "2026-11-19",
+            "file": "it_rain_20261119.bin.gz",
+            "max_mm": 65,
+            "sha256": "3196e321d97a6135dc9c3dbfe72ebe009a258a36f72e297c1757ad646ca6339d",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 27428,
+            "date": "2026-11-20",
+            "file": "it_rain_20261120.bin.gz",
+            "max_mm": 33,
+            "sha256": "51d3d451157f007163a24f96ff35057267188a6404a089c80a5c356ac99a75e7",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 18584,
+            "date": "2026-11-21",
+            "file": "it_rain_20261121.bin.gz",
+            "max_mm": 24,
+            "sha256": "eef4b285c152d71c56b528721e6138dd85966b5c6cf586fca2adb1fdbbb89b3d",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 55820,
+            "date": "2026-11-22",
+            "file": "it_rain_20261122.bin.gz",
+            "max_mm": 93,
+            "sha256": "7d5d593ae306aded4eaac866cc66f5a45c59895243184e1e773b6944f25acb31",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 22626,
+            "date": "2026-11-23",
+            "file": "it_rain_20261123.bin.gz",
+            "max_mm": 26,
+            "sha256": "85e50c159de769a9ecf268f12a4bffc517b3d36f9fba5b60e6dfadd315fd8e08",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 13822,
+            "date": "2026-11-24",
+            "file": "it_rain_20261124.bin.gz",
+            "max_mm": 23,
+            "sha256": "b40ed519c6604545dcc5ce634af8c890cb70fd701cd37dddca2f1dc5cbf32525",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 49147,
+            "date": "2026-11-25",
+            "file": "it_rain_20261125.bin.gz",
+            "max_mm": 94,
+            "sha256": "ca0b6937fb8ea64b9785ea206f749a9bc86b0322b6d3a928b3e7fd697ede0278",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 68575,
+            "date": "2026-11-26",
+            "file": "it_rain_20261126.bin.gz",
+            "max_mm": 85,
+            "sha256": "86fc601078006827bacf3489678505cbdf807d2eca0dff88785b11600c776365",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 11564,
+            "date": "2026-11-27",
+            "file": "it_rain_20261127.bin.gz",
+            "max_mm": 30,
+            "sha256": "2081c618e1b6895d17a26c5f9e756dcccd09dab34559b2f265016da7cb7afa27",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 7674,
+            "date": "2026-11-28",
+            "file": "it_rain_20261128.bin.gz",
+            "max_mm": 11,
+            "sha256": "c72c3c3d6d2f3d915b0e2c2ec101b503e747661218fbb457b3d17d914f7c2d7d",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 8049,
+            "date": "2026-11-29",
+            "file": "it_rain_20261129.bin.gz",
+            "max_mm": 7,
+            "sha256": "df37ce50fee1f7239ae165f12419e2db7d7dd7ced8a2e4fd03a83acade42eed4",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 7486,
+            "date": "2026-11-30",
+            "file": "it_rain_20261130.bin.gz",
+            "max_mm": 25,
+            "sha256": "43b74bb2dbfb2691e8d212a58345aaa3d204eedb2ddda3673bf8e6c20b7847c8",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 4785,
+            "date": "2026-12-01",
+            "file": "it_rain_20261201.bin.gz",
+            "max_mm": 9,
+            "sha256": "557244d66d5fd409183f14e7cdcadf636a11cde773cec345ba7a4880ed751c28",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 5585,
+            "date": "2026-12-02",
+            "file": "it_rain_20261202.bin.gz",
+            "max_mm": 9,
+            "sha256": "e3463f862abc4f6d673bdee05238fbbb02dfd9f8e338dabb89c9cb4f40a2f9f7",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 4598,
+            "date": "2026-12-03",
+            "file": "it_rain_20261203.bin.gz",
+            "max_mm": 11,
+            "sha256": "58bbfbbb78bbc855d1acd5f8e4a838eff1ca5248790f358e2a3881319f8f2da9",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 3378,
+            "date": "2026-12-04",
+            "file": "it_rain_20261204.bin.gz",
+            "max_mm": 9,
+            "sha256": "1a4196bb362749166fc5bbab2d364714b146b4913ebf1ff24d6c4855a0708ad1",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 2349,
+            "date": "2026-12-05",
+            "file": "it_rain_20261205.bin.gz",
+            "max_mm": 2,
+            "sha256": "712ea5a4b936e580c4415387be9e3a1fb4ac8b5b964a14898f4b39927046c5ee",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 2581,
+            "date": "2026-12-06",
+            "file": "it_rain_20261206.bin.gz",
+            "max_mm": 3,
+            "sha256": "e12e62d002706c7cb316c1ff27109182ae8cbbe35820ab876d97bcc7fe583624",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 2850,
+            "date": "2026-12-07",
+            "file": "it_rain_20261207.bin.gz",
+            "max_mm": 26,
+            "sha256": "feb986e0810999ffa73990423fbee60a0ecb9e24d126a244d5b7ffedfc1e1192",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 5776,
+            "date": "2026-12-08",
+            "file": "it_rain_20261208.bin.gz",
+            "max_mm": 4,
+            "sha256": "32c9eea37dc59c9a08c7167a4717d031b655da7de4f1764691f2d44131ad56ab",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 21448,
+            "date": "2026-12-09",
+            "file": "it_rain_20261209.bin.gz",
+            "max_mm": 19,
+            "sha256": "9810697c89bc737d9045c0bcdf05c28bb1332ba94d7dd0cecbc5e994688f60a4",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 31815,
+            "date": "2026-12-10",
+            "file": "it_rain_20261210.bin.gz",
+            "max_mm": 55,
+            "sha256": "87176d3947270bd63b14f961f645b6b43f71c314290a1ef583ff7918eda5e3d9",
+            "valid_percent": 42.3
+          },
+          {
+            "bytes": 31240,
+            "date": "2026-12-11",
+            "file": "it_rain_20261211.bin.gz",
+            "max_mm": 32,
+            "sha256": "2c5a80bdd193ba278918eed97d02705103da66a4eb972d33598af2395fc7f687",
+            "valid_percent": 42.3
+          }
+        ],
+        "label": "Radar-DPC, Merging CUM24",
+        "licence": "CC BY-SA 4.0"
+      },
+      "inca": {
+        "days": [
+          {
+            "bytes": 81416,
+            "date": "2026-11-12",
+            "file": "at_rain_20261112.bin.gz",
+            "max_mm": 52,
+            "sha256": "1301fc36171f321c3e6c346d33389dd6962449bf0e57076d1827471ea138f003",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 67459,
+            "date": "2026-11-13",
+            "file": "at_rain_20261113.bin.gz",
+            "max_mm": 66,
+            "sha256": "1ee93f395b93b9a6781bdf845985844e2b9548e8b1d747740a0f24ebaad73b93",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2405,
+            "date": "2026-11-14",
+            "file": "at_rain_20261114.bin.gz",
+            "max_mm": 6,
+            "sha256": "927c0c8b489e7140f590fe22986cd16af1e29d84372f9402a880846d4d1bb4a0",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 10288,
+            "date": "2026-11-15",
+            "file": "at_rain_20261115.bin.gz",
+            "max_mm": 26,
+            "sha256": "d4f34a35074f77e003290d62734f3c06e7fd341733aa70dda03107112aaacccc",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 34029,
+            "date": "2026-11-16",
+            "file": "at_rain_20261116.bin.gz",
+            "max_mm": 35,
+            "sha256": "9649dbcae9f23ad947f4766170a08a1f33a443ea12c6ca9e453938c40d012780",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 57416,
+            "date": "2026-11-17",
+            "file": "at_rain_20261117.bin.gz",
+            "max_mm": 59,
+            "sha256": "ba28982ac580b59b0c65663a6bd43a9046af9b0c74e61fd4995417b2b7431160",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 48539,
+            "date": "2026-11-18",
+            "file": "at_rain_20261118.bin.gz",
+            "max_mm": 46,
+            "sha256": "99981ab9a83b2510405c81e8f697a1c42bf7790fa6d9cb1dcbbff5ab836879d4",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 73288,
+            "date": "2026-11-19",
+            "file": "at_rain_20261119.bin.gz",
+            "max_mm": 46,
+            "sha256": "522bce133f8139ed6109e0f3f1d6b054d94af5d2555e372ecb38f8e53bbe6a6a",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 38717,
+            "date": "2026-11-20",
+            "file": "at_rain_20261120.bin.gz",
+            "max_mm": 48,
+            "sha256": "3a4b642bf59f6a1fff3f3d83aa7b276fddf6c4893645f68cc5f36d9c95bb499c",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 49705,
+            "date": "2026-11-21",
+            "file": "at_rain_20261121.bin.gz",
+            "max_mm": 41,
+            "sha256": "65f548fec0e4f565a7ad957635eb27de8d3e9e86059c3b8fad4284079a7e9070",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 47804,
+            "date": "2026-11-22",
+            "file": "at_rain_20261122.bin.gz",
+            "max_mm": 70,
+            "sha256": "9684a4578a8732eb1b1a7c868dd02d00257f0b1d6732279e723cbc7d244d557a",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 23014,
+            "date": "2026-11-23",
+            "file": "at_rain_20261123.bin.gz",
+            "max_mm": 66,
+            "sha256": "83737debdf8c85678d18524c26a320fc2a78d7dc127aea530bb7a39b7dc33bb5",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 5511,
+            "date": "2026-11-24",
+            "file": "at_rain_20261124.bin.gz",
+            "max_mm": 7,
+            "sha256": "f056537369563cf543f816c784da949fb20ae61da57c890213cd81b53dc24246",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 29536,
+            "date": "2026-11-25",
+            "file": "at_rain_20261125.bin.gz",
+            "max_mm": 38,
+            "sha256": "b7d5d47f220f5e10d58adfa0392d6304ac9ba501263cabeb2d76da018a32cc98",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 83775,
+            "date": "2026-11-26",
+            "file": "at_rain_20261126.bin.gz",
+            "max_mm": 81,
+            "sha256": "b6c4953177448d63271ef17494a03005d412ae8c86bcb7875b741fc38353218a",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 11046,
+            "date": "2026-11-27",
+            "file": "at_rain_20261127.bin.gz",
+            "max_mm": 6,
+            "sha256": "91c571e6bae607512c8d9b2065161337bab294c39b0076b1162e363627298544",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 3200,
+            "date": "2026-11-28",
+            "file": "at_rain_20261128.bin.gz",
+            "max_mm": 6,
+            "sha256": "fef5cea0005228d4d1f172e0c59057d89bc1468c1d4775def7143515ca30d4ac",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 5760,
+            "date": "2026-11-29",
+            "file": "at_rain_20261129.bin.gz",
+            "max_mm": 11,
+            "sha256": "43ae900c556f330547875a5cfb18c1081d4e78c6d0d54e7d80b46db9d8a00ade",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 18715,
+            "date": "2026-11-30",
+            "file": "at_rain_20261130.bin.gz",
+            "max_mm": 12,
+            "sha256": "dafd0702ff8d837e969a223c33411652bf6da33429afbf8235fcfa5f5ab5c9c1",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2355,
+            "date": "2026-12-01",
+            "file": "at_rain_20261201.bin.gz",
+            "max_mm": 7,
+            "sha256": "48d37c3fbbdd13f061462bb44fe4d94bcde595196363e02e545445ea40edb1bd",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2395,
+            "date": "2026-12-02",
+            "file": "at_rain_20261202.bin.gz",
+            "max_mm": 4,
+            "sha256": "3dbe0b2581bc361bbc6e1d2454b0cbfd30de9fecff8f2eb512c8ffc7b8926530",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2780,
+            "date": "2026-12-03",
+            "file": "at_rain_20261203.bin.gz",
+            "max_mm": 6,
+            "sha256": "2e4cc01e2ae0d9304b56c108e032ee996330e30c14ec28c2d64a2f3a784ff334",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2303,
+            "date": "2026-12-04",
+            "file": "at_rain_20261204.bin.gz",
+            "max_mm": 7,
+            "sha256": "7ec8f5ed701c329b944975ebb0ac319bcb999c958d6537f922802ec67bf4419b",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2296,
+            "date": "2026-12-05",
+            "file": "at_rain_20261205.bin.gz",
+            "max_mm": 3,
+            "sha256": "c56aa8fc820d370200ea6a5e7bf076c13d7d64b6a18130fb492451a3c29b5b1c",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2307,
+            "date": "2026-12-06",
+            "file": "at_rain_20261206.bin.gz",
+            "max_mm": 5,
+            "sha256": "6d55df8f573d0573ff7dc8c00a00b0d6494233170ea73354c5f198341c403de8",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 2308,
+            "date": "2026-12-07",
+            "file": "at_rain_20261207.bin.gz",
+            "max_mm": 3,
+            "sha256": "b1988cb6c8882ed780a0d1dcba6970014e9a092e0f40b2375fe47d97e220bde9",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 24241,
+            "date": "2026-12-08",
+            "file": "at_rain_20261208.bin.gz",
+            "max_mm": 10,
+            "sha256": "6dea0336f9588d2dd748934f810ba307ce136ca581824b16cc89f338bcf59e85",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 66335,
+            "date": "2026-12-09",
+            "file": "at_rain_20261209.bin.gz",
+            "max_mm": 43,
+            "sha256": "c09605e811ac96bee3e031c77f6cfd0ff5c88af1f421e2b2c182a57195ee7c6a",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 86925,
+            "date": "2026-12-10",
+            "file": "at_rain_20261210.bin.gz",
+            "max_mm": 87,
+            "sha256": "d7c435636e3dd89462258c133fc8429355668eb274520f1b8f4a8e7a3d9909f9",
+            "valid_percent": 73.5
+          },
+          {
+            "bytes": 79015,
+            "date": "2026-12-11",
+            "file": "at_rain_20261211.bin.gz",
+            "max_mm": 65,
+            "sha256": "4758fe0bde1bbd1c7ade099c3858d8e5db7f11361ba9c381f375409928085268",
+            "valid_percent": 73.5
+          }
+        ],
+        "doi": "10.60669/6akt-5p05",
+        "label": "GeoSphere Austria, INCA",
+        "licence": "CC BY 4.0"
+      },
+      "rprelimd": {
+        "days": [
+          {
+            "bytes": 32104,
+            "date": "2026-11-12",
+            "file": "ch_rain_20261112.bin.gz",
+            "max_mm": 44,
+            "sha256": "5250d40b5c5af20eaeac26068c45f01697e23ae08b46b13605fdfb79f263f12d",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 4197,
+            "date": "2026-11-13",
+            "file": "ch_rain_20261113.bin.gz",
+            "max_mm": 9,
+            "sha256": "29945fc017b51b225414051e3bd3a84e276f031422059deadf5ab1b3ebf4cf6b",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 9151,
+            "date": "2026-11-14",
+            "file": "ch_rain_20261114.bin.gz",
+            "max_mm": 23,
+            "sha256": "3188ff8a9124a118ccda884a8b9f710300c9435b3ad2a8ad2301e195ec7f51b0",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 18009,
+            "date": "2026-11-15",
+            "file": "ch_rain_20261115.bin.gz",
+            "max_mm": 33,
+            "sha256": "11c073b3c8bf656451f261c9c213122e58ebf3ac3723d1354f9e9f0cb2251217",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 16966,
+            "date": "2026-11-16",
+            "file": "ch_rain_20261116.bin.gz",
+            "max_mm": 37,
+            "sha256": "171ffd7db650920cc576a7e8648c71f09dc2e3f41edb82582799376836948bc5",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 24577,
+            "date": "2026-11-18",
+            "file": "ch_rain_20261118.bin.gz",
+            "max_mm": 41,
+            "sha256": "61f08f8fc0554ab7acc66298603d69d7e8bd755c261717ffcb72a71af024d96b",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 29266,
+            "date": "2026-11-19",
+            "file": "ch_rain_20261119.bin.gz",
+            "max_mm": 60,
+            "sha256": "4fc4fb8d7bb196f6cc2eadd43d715d4219f317476233bad992caedcb90208d8c",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 27130,
+            "date": "2026-11-20",
+            "file": "ch_rain_20261120.bin.gz",
+            "max_mm": 44,
+            "sha256": "4267ab93ada13c28d458e86e56f795d4601ffc13c507eaafa56bf917955dbef4",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 13516,
+            "date": "2026-11-21",
+            "file": "ch_rain_20261121.bin.gz",
+            "max_mm": 23,
+            "sha256": "d457c024ea89326ec5f78e27556c889dcf3f6350aea6aa3fcaf645a165f7ca3c",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 35513,
+            "date": "2026-11-22",
+            "file": "ch_rain_20261122.bin.gz",
+            "max_mm": 100,
+            "sha256": "4be46f48b418a4e106bd5d41257d64dfeb8d8306695e7a88d24a3b939c6203ef",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 19949,
+            "date": "2026-11-23",
+            "file": "ch_rain_20261123.bin.gz",
+            "max_mm": 41,
+            "sha256": "edf99083e0c64f44a3368e652d2deeb6ebcbcf2c52883e2bf84ee1cf5b71f7a9",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 12322,
+            "date": "2026-11-24",
+            "file": "ch_rain_20261124.bin.gz",
+            "max_mm": 22,
+            "sha256": "68c72ea07824dc992acc6f27194a11ca6f7a26722ba3102a599e25b5acc493af",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 15261,
+            "date": "2026-11-25",
+            "file": "ch_rain_20261125.bin.gz",
+            "max_mm": 19,
+            "sha256": "b4ecf8328f4a22757aba4ab7f211440acb7a3db988dc4e4127daeb16150ff3bd",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 16519,
+            "date": "2026-11-26",
+            "file": "ch_rain_20261126.bin.gz",
+            "max_mm": 22,
+            "sha256": "fca6f07f04dedfeadc64d7f36479f3ab5d513509e59fa17cabf3c3c5da981794",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 3374,
+            "date": "2026-11-27",
+            "file": "ch_rain_20261127.bin.gz",
+            "max_mm": 3,
+            "sha256": "bd73b3210947aff208ee0af66e9699397d7181be326a52e08a904807da755c70",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 3015,
+            "date": "2026-11-28",
+            "file": "ch_rain_20261128.bin.gz",
+            "max_mm": 3,
+            "sha256": "64729f2c304c0345be53e973bf979be431d65e995c8148dae0f3d66ecf17b47a",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 6532,
+            "date": "2026-11-29",
+            "file": "ch_rain_20261129.bin.gz",
+            "max_mm": 6,
+            "sha256": "e39751fcc016fa8eae975c69fc64d8e8929eb36c0f2a428008b1dd36b80f9841",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 3540,
+            "date": "2026-11-30",
+            "file": "ch_rain_20261130.bin.gz",
+            "max_mm": 7,
+            "sha256": "219867b9e15aa57de5aa109cec06e1f6cd382cee8e139fca26e6db5b847e9c74",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 3050,
+            "date": "2026-12-01",
+            "file": "ch_rain_20261201.bin.gz",
+            "max_mm": 3,
+            "sha256": "95e90436c351c9811b4c4f9f855899f626d32e9946f755c8dd5a8d658ebec601",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 3572,
+            "date": "2026-12-02",
+            "file": "ch_rain_20261202.bin.gz",
+            "max_mm": 7,
+            "sha256": "9139fc231225213cffc28bad30944de6aaf6454758fe4caf7adaa915c1383f62",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 2970,
+            "date": "2026-12-03",
+            "file": "ch_rain_20261203.bin.gz",
+            "max_mm": 2,
+            "sha256": "71e38084f4cb20eae5f03282823bdb31db92247b1745de01c7f3766854f9562a",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 3005,
+            "date": "2026-12-04",
+            "file": "ch_rain_20261204.bin.gz",
+            "max_mm": 2,
+            "sha256": "3008b3bebf1237d44807cdd3fa770b321fd4e21c2e2d356273bc43f7893e5805",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 2805,
+            "date": "2026-12-05",
+            "file": "ch_rain_20261205.bin.gz",
+            "max_mm": 0,
+            "sha256": "a1c143f06de80d4bcea8fda8a3ff7aab54f05c9225d238e8ceb788e2d83d1a3d",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 2805,
+            "date": "2026-12-06",
+            "file": "ch_rain_20261206.bin.gz",
+            "max_mm": 0,
+            "sha256": "a1c143f06de80d4bcea8fda8a3ff7aab54f05c9225d238e8ceb788e2d83d1a3d",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 2805,
+            "date": "2026-12-07",
+            "file": "ch_rain_20261207.bin.gz",
+            "max_mm": 0,
+            "sha256": "a1c143f06de80d4bcea8fda8a3ff7aab54f05c9225d238e8ceb788e2d83d1a3d",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 2885,
+            "date": "2026-12-08",
+            "file": "ch_rain_20261208.bin.gz",
+            "max_mm": 1,
+            "sha256": "2862e72e1adf00a3e8802171d5a4482c77ad9562b6a699e56e5a71f6c93146f9",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 24654,
+            "date": "2026-12-09",
+            "file": "ch_rain_20261209.bin.gz",
+            "max_mm": 43,
+            "sha256": "edd133f9ad061c069e50ba40009b2064bb0b51d68e36851637fa8ee233b1014f",
+            "valid_percent": 18.6
+          },
+          {
+            "bytes": 36971,
+            "date": "2026-12-10",
+            "file": "ch_rain_20261210.bin.gz",
+            "max_mm": 74,
+            "sha256": "4ebdcea299ad9d715a134d649876e47d938bbb3d63d93de277747cb4dc657e50",
+            "valid_percent": 18.6
+          }
+        ],
+        "label": "Quelle: MeteoSchweiz, RprelimD",
+        "licence": "CC BY 4.0"
+      }
+    }
+  },
+  "daily": {
+    "coverage": "dwd__SF-Produkt_(0-24)",
+    "days": [
+      {
+        "bytes": 32624,
+        "date": "2026-10-27",
+        "file": "rain_day_20261027.bin.gz",
+        "max_mm": 8.7,
+        "sha256": "8bb8237060fbabb73c39d427d5556082acc1883cbc760691216152f293733129",
+        "time": "2026-10-27T00:00:00.000Z",
+        "wet_percent": 27.1
+      },
+      {
+        "bytes": 67022,
+        "date": "2026-10-28",
+        "file": "rain_day_20261028.bin.gz",
+        "max_mm": 22.7,
+        "sha256": "4942b33980d9cfe9b9e2e85083d89bf145908dada9c41237a5a66bb622cc6bcd",
+        "time": "2026-10-28T00:00:00.000Z",
+        "wet_percent": 52.4
+      },
+      {
+        "bytes": 8747,
+        "date": "2026-10-29",
+        "file": "rain_day_20261029.bin.gz",
+        "max_mm": 4.2,
+        "sha256": "88c9dc4d80ed819a4de9cecb7a55b530ef2aead6d62d177b4289cf1725ca5960",
+        "time": "2026-10-29T00:00:00.000Z",
+        "wet_percent": 3.2
+      },
+      {
+        "bytes": 3619,
+        "date": "2026-10-30",
+        "file": "rain_day_20261030.bin.gz",
+        "max_mm": 0.7,
+        "sha256": "540e95e954e160831c4131c040e42ef9bd1989971807e3ec26eb5593a6ac11c7",
+        "time": "2026-10-30T00:00:00.000Z",
+        "wet_percent": 0.0
+      },
+      {
+        "bytes": 8259,
+        "date": "2026-10-31",
+        "file": "rain_day_20261031.bin.gz",
+        "max_mm": 5.9,
+        "sha256": "37fc4758d5c423f3bd236bab5f8ddf3441d604b09d49f4fda4d6c9d251b6bb67",
+        "time": "2026-10-31T00:00:00.000Z",
+        "wet_percent": 2.9
+      },
+      {
+        "bytes": 15141,
+        "date": "2026-11-01",
+        "file": "rain_day_20261101.bin.gz",
+        "max_mm": 13.7,
+        "sha256": "e699e17a1c6b607f35ad88c214fb6026121c5486736915ce048ca413cd9189a7",
+        "time": "2026-11-01T00:00:00.000Z",
+        "wet_percent": 7.7
+      },
+      {
+        "bytes": 25011,
+        "date": "2026-11-02",
+        "file": "rain_day_20261102.bin.gz",
+        "max_mm": 7.0,
+        "sha256": "8c49f9853872ab4272aa4fd9b4d6530e07eb85acf7ba4cb8aaac4d1c3881470a",
+        "time": "2026-11-02T00:00:00.000Z",
+        "wet_percent": 15.9
+      },
+      {
+        "bytes": 4602,
+        "date": "2026-11-03",
+        "file": "rain_day_20261103.bin.gz",
+        "max_mm": 2.8,
+        "sha256": "09d309f1445e6280c4343f60364f4b8b6444ef8e5fc42772ed562dde060b1438",
+        "time": "2026-11-03T00:00:00.000Z",
+        "wet_percent": 0.9
+      },
+      {
+        "bytes": 3598,
+        "date": "2026-11-04",
+        "file": "rain_day_20261104.bin.gz",
+        "max_mm": 0.8,
+        "sha256": "9f7d269df660406edc218bfbc83175fe0bb154bbf12c377829bc8a5d740042f3",
+        "time": "2026-11-04T00:00:00.000Z",
+        "wet_percent": 0.1
+      },
+      {
+        "bytes": 4380,
+        "date": "2026-11-05",
+        "file": "rain_day_20261105.bin.gz",
+        "max_mm": 3.3,
+        "sha256": "44c0fbb2f88788847f345a66b97ce0e7e07ddb6186a4618ecebf795eec11a9b4",
+        "time": "2026-11-05T00:00:00.000Z",
+        "wet_percent": 0.6
+      },
+      {
+        "bytes": 13911,
+        "date": "2026-11-06",
+        "file": "rain_day_20261106.bin.gz",
+        "max_mm": 15.1,
+        "sha256": "d6cb8f5879b44a5051c704c321623829af7059c0b700d9f62e969664450b3e66",
+        "time": "2026-11-06T00:00:00.000Z",
+        "wet_percent": 7.0
+      },
+      {
+        "bytes": 7849,
+        "date": "2026-11-07",
+        "file": "rain_day_20261107.bin.gz",
+        "max_mm": 8.0,
+        "sha256": "6253ee5d461f6f5c920eafac431a6015252cd320954993317660a8ff51b751c2",
+        "time": "2026-11-07T00:00:00.000Z",
+        "wet_percent": 2.4
+      },
+      {
+        "bytes": 18001,
+        "date": "2026-11-08",
+        "file": "rain_day_20261108.bin.gz",
+        "max_mm": 13.6,
+        "sha256": "838ef84688362177e907c7c3bf9bf547cd4acbc3941001974c181289bc35f884",
+        "time": "2026-11-08T00:00:00.000Z",
+        "wet_percent": 7.7
+      },
+      {
+        "bytes": 37163,
+        "date": "2026-11-09",
+        "file": "rain_day_20261109.bin.gz",
+        "max_mm": 78.1,
+        "sha256": "676a18ad46ed90f33b0f9e530003c0587b0762c1bede09407e5fb9ba0f7b1a6a",
+        "time": "2026-11-09T00:00:00.000Z",
+        "wet_percent": 19.1
+      },
+      {
+        "bytes": 63561,
+        "date": "2026-11-10",
+        "file": "rain_day_20261110.bin.gz",
+        "max_mm": 58.1,
+        "sha256": "4171ac2b8708d5fefa03a2bdf8d55b9e6c8f4578fae384e32d7e9c888e732a2f",
+        "time": "2026-11-10T00:00:00.000Z",
+        "wet_percent": 41.9
+      },
+      {
+        "bytes": 93330,
+        "date": "2026-11-11",
+        "file": "rain_day_20261111.bin.gz",
+        "max_mm": 37.4,
+        "sha256": "ed9f7246f4bbc5823c5dd821a86b609e26341edbc6a3b5177d321acd0c2e7d98",
+        "time": "2026-11-11T00:00:00.000Z",
+        "wet_percent": 59.2
+      },
+      {
+        "bytes": 51534,
+        "date": "2026-11-12",
+        "file": "rain_day_20261112.bin.gz",
+        "max_mm": 28.0,
+        "sha256": "f88ac0a5fb622fa05c8864e288a2b58ae978154d006a4beacce4a256f2b1215c",
+        "time": "2026-11-12T00:00:00.000Z",
+        "wet_percent": 37.2
+      },
+      {
+        "bytes": 35326,
+        "date": "2026-11-13",
+        "file": "rain_day_20261113.bin.gz",
+        "max_mm": 21.5,
+        "sha256": "d33e0dfcf6da52d5e1b329850ce47439a05a23b82d32ac04aae542842f7c8868",
+        "time": "2026-11-13T00:00:00.000Z",
+        "wet_percent": 23.5
+      },
+      {
+        "bytes": 5997,
+        "date": "2026-11-14",
+        "file": "rain_day_20261114.bin.gz",
+        "max_mm": 2.7,
+        "sha256": "3c699a9bca3b74ae22673c5671ea7d30aba5dc5dbd42d84e1b10c399f242c117",
+        "time": "2026-11-14T00:00:00.000Z",
+        "wet_percent": 1.4
+      },
+      {
+        "bytes": 66891,
+        "date": "2026-11-15",
+        "file": "rain_day_20261115.bin.gz",
+        "max_mm": 41.1,
+        "sha256": "6c610ed76cbb04713beaaf9121db22960cff37d198f1daa79a29f186093e3fe3",
+        "time": "2026-11-15T00:00:00.000Z",
+        "wet_percent": 53.5
+      },
+      {
+        "bytes": 126633,
+        "date": "2026-11-16",
+        "file": "rain_day_20261116.bin.gz",
+        "max_mm": 49.7,
+        "sha256": "9eee4026e3aeabf9e1c034f2a03d40693dd2969cfcde3c9cf6518156fa20a29b",
+        "time": "2026-11-16T00:00:00.000Z",
+        "wet_percent": 91.4
+      },
+      {
+        "bytes": 170912,
+        "date": "2026-11-17",
+        "file": "rain_day_20261117.bin.gz",
+        "max_mm": 70.5,
+        "sha256": "6d9cbab53fb87b850f738b414ce0c8da319288c43a3b6012a54d1bc3be146af0",
+        "time": "2026-11-17T00:00:00.000Z",
+        "wet_percent": 98.8
+      },
+      {
+        "bytes": 164604,
+        "date": "2026-11-18",
+        "file": "rain_day_20261118.bin.gz",
+        "max_mm": 50.8,
+        "sha256": "f2c25f770a6d53e478d81d285703708d0647e4591ec18f5e8969a8cbcf125270",
+        "time": "2026-11-18T00:00:00.000Z",
+        "wet_percent": 95.5
+      },
+      {
+        "bytes": 152827,
+        "date": "2026-11-19",
+        "file": "rain_day_20261119.bin.gz",
+        "max_mm": 65.8,
+        "sha256": "8033a23572877e15e1f9c45a89aacfe31584d5f3e415cbd46286bd46a5b2fe7a",
+        "time": "2026-11-19T00:00:00.000Z",
+        "wet_percent": 93.8
+      },
+      {
+        "bytes": 111913,
+        "date": "2026-11-20",
+        "file": "rain_day_20261120.bin.gz",
+        "max_mm": 75.7,
+        "sha256": "c968b90b74795d5ff9db0f4cc9be393f0472f1f04dd21bb167c0f5fa750685d4",
+        "time": "2026-11-20T00:00:00.000Z",
+        "wet_percent": 61.0
+      },
+      {
+        "bytes": 51718,
+        "date": "2026-11-21",
+        "file": "rain_day_20261121.bin.gz",
+        "max_mm": 28.4,
+        "sha256": "980dace1e65f29a68b70ffa60be7eb0295f2f1640b203cab7e01fd0b8efd54ce",
+        "time": "2026-11-21T00:00:00.000Z",
+        "wet_percent": 36.5
+      },
+      {
+        "bytes": 31213,
+        "date": "2026-11-22",
+        "file": "rain_day_20261122.bin.gz",
+        "max_mm": 56.4,
+        "sha256": "da7d4e0f501e47bfd96f4bfba592ec297a8a09891974e910bd9a6a305ad06af5",
+        "time": "2026-11-22T00:00:00.000Z",
+        "wet_percent": 19.9
+      },
+      {
+        "bytes": 25089,
+        "date": "2026-11-23",
+        "file": "rain_day_20261123.bin.gz",
+        "max_mm": 31.4,
+        "sha256": "9fdb5d6a8604a0ab9b7b7ba8187be723fad00524ac55f0f71b49770e9bcbfe1e",
+        "time": "2026-11-23T00:00:00.000Z",
+        "wet_percent": 12.8
+      },
+      {
+        "bytes": 6551,
+        "date": "2026-11-24",
+        "file": "rain_day_20261124.bin.gz",
+        "max_mm": 5.8,
+        "sha256": "b68f715c785290a9ae012c593d134a85f9e83f46e77f93f4c9c726be3a41952b",
+        "time": "2026-11-24T00:00:00.000Z",
+        "wet_percent": 1.7
+      },
+      {
+        "bytes": 14831,
+        "date": "2026-11-25",
+        "file": "rain_day_20261125.bin.gz",
+        "max_mm": 10.9,
+        "sha256": "36da61766e72c4e2a2aeb8b4d3be11a3cebe04fdf984889b4d6f8d726b352075",
+        "time": "2026-11-25T00:00:00.000Z",
+        "wet_percent": 8.1
+      }
+    ],
+    "east": 16.71504,
+    "height": 940,
+    "label": "Tagessummen",
+    "north": 55.054403,
+    "south": 46.832788,
+    "west": 4.512403,
+    "width": 800
+  },
+  "layers": {
+    "sf": {
+      "bytes": 106887,
+      "coverage": "dwd__SF-Produkt",
+      "east": 16.778596,
+      "file": "rain_sf.bin.gz",
+      "height": 975,
+      "label": "24 Stunden",
+      "layer": "sf",
+      "max_mm": 32.9,
+      "measured": "2026-12-12T04:50:00.000Z",
+      "median_mm": 1.3,
+      "north": 55.34882,
+      "sha256": "a472395e67d21292b87964178761d2291ed66f1593367f3712223cb8f0f89645",
+      "south": 46.824124,
+      "west": 4.647475,
+      "width": 791
+    },
+    "w4": {
+      "bytes": 196075,
+      "coverage": "dwd__RADOLAN-W4",
+      "east": 15.045578,
+      "file": "rain_w4.bin.gz",
+      "height": 893,
+      "label": "30 Tage",
+      "layer": "w4",
+      "max_mm": 368.6,
+      "measured": "2026-12-11T05:50:00.000Z",
+      "median_mm": 73.0,
+      "north": 55.0618,
+      "sha256": "ebff0883ddfda971254cab67e7fb0ad32825ab019afdb58fa87fe5b835c84864",
+      "south": 47.262088,
+      "west": 5.859053,
+      "width": 599
+    }
+  },
+  "model": {
+    "api": "http://127.0.0.1:8080/v1/forecast",
+    "built": "2026-12-12T09:54:57+00:00",
+    "cell_m": 12000,
+    "elevation": {
+      "bytes": 6518,
+      "file": "model_elevation.bin.gz",
+      "sha256": "c586dc9a26a978c475555423db2a5449ba11c973e65a901567649450de8258ae"
+    },
+    "fetched": [
+      "2026-12-11"
+    ],
+    "instrument": "ghcr.io/open-meteo/open-meteo@sha256:bf94e8b39761b59a91bd04bb926b3834cad00eaf71f1aa64b2fd17fbe987846a",
+    "last_fetch": null,
+    "licence": "CC BY 4.0",
+    "mask": "Germany excluded (approximate polygon)",
+    "points": 3943,
+    "rain": {
+      "days": [
+        {
+          "bytes": 2018,
+          "date": "2026-11-12",
+          "file": "model_rain_20261112.bin.gz",
+          "max_mm": 83,
+          "sha256": "29ab5ed3b206817677df88ff0837cb924f1dba427d2aae7e09e24332825b465e",
+          "wet_percent": 91.8
+        },
+        {
+          "bytes": 1758,
+          "date": "2026-11-13",
+          "file": "model_rain_20261113.bin.gz",
+          "max_mm": 46,
+          "sha256": "40a939002a19f02735161dea406879f20ff94fac0ba52348a027a41fd28f01e2",
+          "wet_percent": 80.7
+        },
+        {
+          "bytes": 269,
+          "date": "2026-11-14",
+          "file": "model_rain_20261114.bin.gz",
+          "max_mm": 8,
+          "sha256": "4ec913e2a6a1a35fced80ba61141743bd33ea3e9ea6964fdb118167d0b423d92",
+          "wet_percent": 4.1
+        },
+        {
+          "bytes": 792,
+          "date": "2026-11-15",
+          "file": "model_rain_20261115.bin.gz",
+          "max_mm": 28,
+          "sha256": "5d53ba59cb0fa6d28b6babd641506a5dab0c4ec8db89e1ff8a2916d471de0f46",
+          "wet_percent": 26.5
+        },
+        {
+          "bytes": 1203,
+          "date": "2026-11-16",
+          "file": "model_rain_20261116.bin.gz",
+          "max_mm": 29,
+          "sha256": "d3fb0a06486c3bd7f102b16f2304b5ef52d16e19ff68f07f446a9b97e2d62db3",
+          "wet_percent": 49.6
+        },
+        {
+          "bytes": 1660,
+          "date": "2026-11-17",
+          "file": "model_rain_20261117.bin.gz",
+          "max_mm": 64,
+          "sha256": "2bf4b54c849a9d1a9c3e97cd7cad7771af2117d40b5aa778db5e2b65493b017a",
+          "wet_percent": 72.5
+        },
+        {
+          "bytes": 1403,
+          "date": "2026-11-18",
+          "file": "model_rain_20261118.bin.gz",
+          "max_mm": 67,
+          "sha256": "97289ce368ee417926d956f17c0bcf0a699f262c9de15d4a6f48ba37c3af5404",
+          "wet_percent": 58.5
+        },
+        {
+          "bytes": 2063,
+          "date": "2026-11-19",
+          "file": "model_rain_20261119.bin.gz",
+          "max_mm": 72,
+          "sha256": "99bb093a6b362ae092d78dc0b82f7bbbc332372bdb5cbac12bb7f0435f096b59",
+          "wet_percent": 92.1
+        },
+        {
+          "bytes": 1215,
+          "date": "2026-11-20",
+          "file": "model_rain_20261120.bin.gz",
+          "max_mm": 57,
+          "sha256": "c08aa22984083a27b3298ee1b6ea32ad15515915d8379a5a75ea37b900a80f7d",
+          "wet_percent": 43.4
+        },
+        {
+          "bytes": 1236,
+          "date": "2026-11-21",
+          "file": "model_rain_20261121.bin.gz",
+          "max_mm": 28,
+          "sha256": "ef0568cf36cb6c24b85ff6ce2e2f76eb70cb45efacf0a1a0f7c20617bb5b76e9",
+          "wet_percent": 53.4
+        },
+        {
+          "bytes": 1636,
+          "date": "2026-11-22",
+          "file": "model_rain_20261122.bin.gz",
+          "max_mm": 131,
+          "sha256": "4141af83d44baaf3502a8f4d84a804879bfa3fd0805bb92ed0504a7296c4277d",
+          "wet_percent": 73.6
+        },
+        {
+          "bytes": 952,
+          "date": "2026-11-23",
+          "file": "model_rain_20261123.bin.gz",
+          "max_mm": 46,
+          "sha256": "1a782a95b05c216cef5a4ccd61d43a6d65246aa2199ca14120f8ddd6e099ba9c",
+          "wet_percent": 30.7
+        },
+        {
+          "bytes": 342,
+          "date": "2026-11-24",
+          "file": "model_rain_20261124.bin.gz",
+          "max_mm": 8,
+          "sha256": "67fb2d081531bf45ea4471879b7a1cf21c9e105096c4890bfa6c014b316c36eb",
+          "wet_percent": 10.4
+        },
+        {
+          "bytes": 1293,
+          "date": "2026-11-25",
+          "file": "model_rain_20261125.bin.gz",
+          "max_mm": 35,
+          "sha256": "3df89eef99d7c00d16938aa6951afaf4ec144c0b83320caf93dc6ce275e14adc",
+          "wet_percent": 57.9
+        },
+        {
+          "bytes": 1978,
+          "date": "2026-11-26",
+          "file": "model_rain_20261126.bin.gz",
+          "max_mm": 72,
+          "sha256": "2adf7a2a257269fed1fe71c2404f8810a62f76fc6dc98e60e52a48f0e875b56a",
+          "wet_percent": 87.1
+        },
+        {
+          "bytes": 368,
+          "date": "2026-11-27",
+          "file": "model_rain_20261127.bin.gz",
+          "max_mm": 22,
+          "sha256": "c05892008d6f5168bc52dcf23ac67d0cbe716514376c39c01728d27ecfa10df4",
+          "wet_percent": 13.2
+        },
+        {
+          "bytes": 158,
+          "date": "2026-11-28",
+          "file": "model_rain_20261128.bin.gz",
+          "max_mm": 3,
+          "sha256": "965f075cc9e857240d800196ef1b762d5cfce50674aa82dd86a5f6ee82aaa940",
+          "wet_percent": 1.7
+        },
+        {
+          "bytes": 353,
+          "date": "2026-11-29",
+          "file": "model_rain_20261129.bin.gz",
+          "max_mm": 5,
+          "sha256": "635018d1f796e0bb09772a85505da32048111c407d745cb621dd8c5c72721aa2",
+          "wet_percent": 11.5
+        },
+        {
+          "bytes": 331,
+          "date": "2026-11-30",
+          "file": "model_rain_20261130.bin.gz",
+          "max_mm": 4,
+          "sha256": "ae5f53d625a05b13939bb522aea6cd8a47231063029b4ff736a2c86a039d071d",
+          "wet_percent": 7.3
+        },
+        {
+          "bytes": 114,
+          "date": "2026-12-01",
+          "file": "model_rain_20261201.bin.gz",
+          "max_mm": 0,
+          "sha256": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+          "wet_percent": 0.0
+        },
+        {
+          "bytes": 114,
+          "date": "2026-12-02",
+          "file": "model_rain_20261202.bin.gz",
+          "max_mm": 0,
+          "sha256": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+          "wet_percent": 0.0
+        },
+        {
+          "bytes": 341,
+          "date": "2026-12-03",
+          "file": "model_rain_20261203.bin.gz",
+          "max_mm": 12,
+          "sha256": "9b485311828bf75805a61e65759eefd80134e5aaab594c7e83c207315cd7e09d",
+          "wet_percent": 9.1
+        },
+        {
+          "bytes": 122,
+          "date": "2026-12-04",
+          "file": "model_rain_20261204.bin.gz",
+          "max_mm": 1,
+          "sha256": "edbfb4464c298260773052476e4ae76bf75d5dd515129f5faf0fa22e889be232",
+          "wet_percent": 0.1
+        },
+        {
+          "bytes": 118,
+          "date": "2026-12-05",
+          "file": "model_rain_20261205.bin.gz",
+          "max_mm": 1,
+          "sha256": "5b747d678c1d7e4822896e290611d260249bfeba37a1eea8c406485f0dd3ef65",
+          "wet_percent": 0.0
+        },
+        {
+          "bytes": 114,
+          "date": "2026-12-06",
+          "file": "model_rain_20261206.bin.gz",
+          "max_mm": 0,
+          "sha256": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+          "wet_percent": 0.0
+        },
+        {
+          "bytes": 114,
+          "date": "2026-12-07",
+          "file": "model_rain_20261207.bin.gz",
+          "max_mm": 0,
+          "sha256": "c634e8e750fed66052d3624d182c10870ddeecde6485e1293eb3714a0be80a20",
+          "wet_percent": 0.0
+        },
+        {
+          "bytes": 450,
+          "date": "2026-12-08",
+          "file": "model_rain_20261208.bin.gz",
+          "max_mm": 7,
+          "sha256": "5c59b5d6a399f1f9223bc801380a89cf6f1d78d9ef193ec85ce264c44d8d2bc9",
+          "wet_percent": 17.7
+        },
+        {
+          "bytes": 1478,
+          "date": "2026-12-09",
+          "file": "model_rain_20261209.bin.gz",
+          "max_mm": 30,
+          "sha256": "c9e8ffe35ab17b5aa2a7e60b00ce32e368d41e3992dc0610fa26a52740da3cdb",
+          "wet_percent": 66.4
+        },
+        {
+          "bytes": 1839,
+          "date": "2026-12-10",
+          "file": "model_rain_20261210.bin.gz",
+          "max_mm": 53,
+          "sha256": "3de34bbd1e6ae291cbc9ee77e09b5d24c118ea9f9b2516c49456a66dad87b4e9",
+          "wet_percent": 72.2
+        },
+        {
+          "bytes": 1735,
+          "date": "2026-12-11",
+          "file": "model_rain_20261211.bin.gz",
+          "max_mm": 52,
+          "sha256": "70930d020470417e0e1f0aed814eb73e90abbfebfea55ce7979afb01f1768922",
+          "wet_percent": 70.6
+        }
+      ],
+      "east": 17.218773,
+      "height": 48,
+      "north": 49.1,
+      "south": 45.596024,
+      "west": 5.9,
+      "width": 105
+    },
+    "source": "Open-Meteo, model icon_d2",
+    "temperature": {
+      "days": [
+        {
+          "date": "2026-11-12",
+          "tmax": {
+            "bytes": 2411,
+            "file": "model_tmax_20261112.bin.gz",
+            "sha256": "cda22e1eb275dcbf6b07f96a2c42d5d3e9da37605ef2cbb04b7283422b3107be"
+          },
+          "tmin": {
+            "bytes": 2382,
+            "file": "model_tmin_20261112.bin.gz",
+            "sha256": "cf12ec36a2123a7cca9e13a4a21abebddda61c365271d708f765faf000f5099f"
+          }
+        },
+        {
+          "date": "2026-11-13",
+          "tmax": {
+            "bytes": 2495,
+            "file": "model_tmax_20261113.bin.gz",
+            "sha256": "e26bdb7b3fd90898cb531df11d869feff0c0a9eb3c57e25b4441888569e2f208"
+          },
+          "tmin": {
+            "bytes": 2497,
+            "file": "model_tmin_20261113.bin.gz",
+            "sha256": "a1eac3e0302dcf9e9fc7ebb0ccfdeef9a63a066d182f791afac3bb84814f43f7"
+          }
+        },
+        {
+          "date": "2026-11-14",
+          "tmax": {
+            "bytes": 2477,
+            "file": "model_tmax_20261114.bin.gz",
+            "sha256": "b7e17b2ce69e75e455c3ec87653a71078882a9c161a8d5d223cb13f1f8ac8f94"
+          },
+          "tmin": {
+            "bytes": 2451,
+            "file": "model_tmin_20261114.bin.gz",
+            "sha256": "60bfbf7924f1d454489bec393056cab1b37d6f5140a40c8096154e32813b6fcd"
+          }
+        },
+        {
+          "date": "2026-11-15",
+          "tmax": {
+            "bytes": 2467,
+            "file": "model_tmax_20261115.bin.gz",
+            "sha256": "40dc86986a9a053b494c8f1adf5c9a16f5df42dc63e6e28363426672a4dc6bae"
+          },
+          "tmin": {
+            "bytes": 2508,
+            "file": "model_tmin_20261115.bin.gz",
+            "sha256": "dac570cb360bccea6fc3ebf378b7128f9117a6c110ed17ab07468f53ce31bc76"
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "tmax": {
+            "bytes": 2511,
+            "file": "model_tmax_20261116.bin.gz",
+            "sha256": "d6b1a4b7ca1c2e230338d5099e1481a4b94aace1dc4a62138660ff2b25fe792c"
+          },
+          "tmin": {
+            "bytes": 2479,
+            "file": "model_tmin_20261116.bin.gz",
+            "sha256": "1ba2f401575b98c127a18e8fa76e6a8b2168160330448d42122e06117c028a60"
+          }
+        },
+        {
+          "date": "2026-11-17",
+          "tmax": {
+            "bytes": 2509,
+            "file": "model_tmax_20261117.bin.gz",
+            "sha256": "a9380c5592adeb6aaad2a95afc42c263180af32043aabc155eedb0289bcbc8fe"
+          },
+          "tmin": {
+            "bytes": 2450,
+            "file": "model_tmin_20261117.bin.gz",
+            "sha256": "a0accb4d407032baa91a7e2ef243ee139b7a01fd40344519d0f29ee76282a2e1"
+          }
+        },
+        {
+          "date": "2026-11-18",
+          "tmax": {
+            "bytes": 2546,
+            "file": "model_tmax_20261118.bin.gz",
+            "sha256": "eb49e160721eb2a3d3cbb08eff0a99bfed61a39eefb81af22075e4a82b76502f"
+          },
+          "tmin": {
+            "bytes": 2533,
+            "file": "model_tmin_20261118.bin.gz",
+            "sha256": "33fcdaccb27700e20a649a61c4af29f2d92180e2d24652765a2aeeae508c4f0b"
+          }
+        },
+        {
+          "date": "2026-11-19",
+          "tmax": {
+            "bytes": 2466,
+            "file": "model_tmax_20261119.bin.gz",
+            "sha256": "7bb0c14c9d28845b8217298da535227798cc9d468abce482ff4a0bdf590a4c93"
+          },
+          "tmin": {
+            "bytes": 2507,
+            "file": "model_tmin_20261119.bin.gz",
+            "sha256": "942697bb93c5129cd3792c17e5efb0f15350efc3faf5d82146801e945ace73ff"
+          }
+        },
+        {
+          "date": "2026-11-20",
+          "tmax": {
+            "bytes": 2545,
+            "file": "model_tmax_20261120.bin.gz",
+            "sha256": "d4e9b3094ca2fa4f320943b467b0df0f49a365e107e9e7d0c22dd953a78843cd"
+          },
+          "tmin": {
+            "bytes": 2507,
+            "file": "model_tmin_20261120.bin.gz",
+            "sha256": "669c827214b559b8cb9cad6012e992146c14cc7f447f528fcd29c4051e73a495"
+          }
+        },
+        {
+          "date": "2026-11-21",
+          "tmax": {
+            "bytes": 2529,
+            "file": "model_tmax_20261121.bin.gz",
+            "sha256": "401d23d8f6a5870e99dedcc0714578b1417a65b4ea09531a3b3854a1b0161976"
+          },
+          "tmin": {
+            "bytes": 2461,
+            "file": "model_tmin_20261121.bin.gz",
+            "sha256": "0ca1077674bc96db0fe42cbe83d02fe5c4da31f5010660d4d4b28ba6c6bbd522"
+          }
+        },
+        {
+          "date": "2026-11-22",
+          "tmax": {
+            "bytes": 2390,
+            "file": "model_tmax_20261122.bin.gz",
+            "sha256": "4733962b3f320d44a53f9ae3af2b4e60989f1221a9dfbf1b8f2593566d31b167"
+          },
+          "tmin": {
+            "bytes": 2468,
+            "file": "model_tmin_20261122.bin.gz",
+            "sha256": "0d8f9bf34a0bef8f0750f833d26e466eb4cafd68bf8cdd57e9b99f679ee8728a"
+          }
+        },
+        {
+          "date": "2026-11-23",
+          "tmax": {
+            "bytes": 2555,
+            "file": "model_tmax_20261123.bin.gz",
+            "sha256": "83e718cd515fb3a1e4d0525f4d5aaef2c6918a2e6e0f0563ac11f820d6047a43"
+          },
+          "tmin": {
+            "bytes": 2494,
+            "file": "model_tmin_20261123.bin.gz",
+            "sha256": "3e2c099ec67ec26658fb92af7242cdb72781e7e2c2c1266451629e8a7e52a1cb"
+          }
+        },
+        {
+          "date": "2026-11-24",
+          "tmax": {
+            "bytes": 2454,
+            "file": "model_tmax_20261124.bin.gz",
+            "sha256": "51dcd36cecc1c29169ed2131f03710a11e623045548962e1f7ed51f8061ba2c5"
+          },
+          "tmin": {
+            "bytes": 2476,
+            "file": "model_tmin_20261124.bin.gz",
+            "sha256": "2eec4fe90d95fd240f32cf8f85338bc0f75b5ca77fc9162658dbf761a4738e0d"
+          }
+        },
+        {
+          "date": "2026-11-25",
+          "tmax": {
+            "bytes": 2432,
+            "file": "model_tmax_20261125.bin.gz",
+            "sha256": "db2a34e49c0e1f7583f3c89d312780be65124d9b482bdb811f970d95692a51e9"
+          },
+          "tmin": {
+            "bytes": 2436,
+            "file": "model_tmin_20261125.bin.gz",
+            "sha256": "affeea8ec4d593793d327739e5b0869fc596cde61e4cf7a50be21ff26adfa6fe"
+          }
+        },
+        {
+          "date": "2026-11-26",
+          "tmax": {
+            "bytes": 2382,
+            "file": "model_tmax_20261126.bin.gz",
+            "sha256": "b6a0bd02ca469be9ccaa8cd6ef631d14cb4bfa44ee79329a2cd835b2a576bd75"
+          },
+          "tmin": {
+            "bytes": 2394,
+            "file": "model_tmin_20261126.bin.gz",
+            "sha256": "59f4ebee53f84b1a80fc7fab8e5dbcdfd8618cdf9a9e4ee2ef032d68ee654606"
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "tmax": {
+            "bytes": 2438,
+            "file": "model_tmax_20261127.bin.gz",
+            "sha256": "6176ecf7e9e0a0ef1d5e96270241139bb0df6482002da79eb2c466a234d83f13"
+          },
+          "tmin": {
+            "bytes": 2440,
+            "file": "model_tmin_20261127.bin.gz",
+            "sha256": "79b3b3b6d1bce203a3153c547f930e6dd431e98d0e158b041eb505a931f32cd1"
+          }
+        },
+        {
+          "date": "2026-11-28",
+          "tmax": {
+            "bytes": 2403,
+            "file": "model_tmax_20261128.bin.gz",
+            "sha256": "f581e715d6a75af523b53f6e539874dfbd61b24b04c87a3d5f1fbdefc0f367e8"
+          },
+          "tmin": {
+            "bytes": 2431,
+            "file": "model_tmin_20261128.bin.gz",
+            "sha256": "afa65a0cec78e95f089cc812be02d5b56ab2e41497bd9e7653b304705f30e865"
+          }
+        },
+        {
+          "date": "2026-11-29",
+          "tmax": {
+            "bytes": 2396,
+            "file": "model_tmax_20261129.bin.gz",
+            "sha256": "8a7d51c0997dd384b30217adcd78e65c8e2751252320b1647d53aa67b72d0a5b"
+          },
+          "tmin": {
+            "bytes": 2379,
+            "file": "model_tmin_20261129.bin.gz",
+            "sha256": "3b0efd7347184cac10464c35451ba979505abd3c9ef5c634fadb00d451ceb7dc"
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "tmax": {
+            "bytes": 2379,
+            "file": "model_tmax_20261130.bin.gz",
+            "sha256": "5baf3f5794bc4909297891802906c7d08bbc86df561df19222b46e2207942bc1"
+          },
+          "tmin": {
+            "bytes": 2355,
+            "file": "model_tmin_20261130.bin.gz",
+            "sha256": "1e0ab4352a4e0f29177e6a6c146c978d48bdb3a503ca9d939cce3752beaa8654"
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "tmax": {
+            "bytes": 2364,
+            "file": "model_tmax_20261201.bin.gz",
+            "sha256": "aefe2d7c5ffe3f108242012ade481814f64e852b4e5ab98572bb45fe75928332"
+          },
+          "tmin": {
+            "bytes": 2386,
+            "file": "model_tmin_20261201.bin.gz",
+            "sha256": "cc42f73f3a53b16a607998a2c41298871a278e6cf8c5806d90fa59be26969023"
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "tmax": {
+            "bytes": 2327,
+            "file": "model_tmax_20261202.bin.gz",
+            "sha256": "e77b9770b3d3b95f657d9151cb87aefa1d0fd27f65df2e7a76766e9d67207bf4"
+          },
+          "tmin": {
+            "bytes": 2435,
+            "file": "model_tmin_20261202.bin.gz",
+            "sha256": "ba1eae322f2b245da0927d99c97564ef29070c86f0e97e2f53d5bea874d03495"
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "tmax": {
+            "bytes": 2363,
+            "file": "model_tmax_20261203.bin.gz",
+            "sha256": "d3945cf8bc91d40c113c4d8361d3e31e459b04e49d147123103c3a32fc2ad103"
+          },
+          "tmin": {
+            "bytes": 2455,
+            "file": "model_tmin_20261203.bin.gz",
+            "sha256": "6983ac990b2fd2382dee45f3b260c2b3b7137b7d564dd9b59023cf9f502ff16e"
+          }
+        },
+        {
+          "date": "2026-12-04",
+          "tmax": {
+            "bytes": 2302,
+            "file": "model_tmax_20261204.bin.gz",
+            "sha256": "0f3991789873804959497fd0b4f1279e834d2fdb6392d4f1dc3170737dba413b"
+          },
+          "tmin": {
+            "bytes": 2433,
+            "file": "model_tmin_20261204.bin.gz",
+            "sha256": "781bd4b13d893e1da38509a5f63e044c7666779db1dc72a5296bc9c5cb603a5e"
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "tmax": {
+            "bytes": 2384,
+            "file": "model_tmax_20261205.bin.gz",
+            "sha256": "90e532de2eb59c719190c91c840915c138e02829b300abc419d118bdd6ffa834"
+          },
+          "tmin": {
+            "bytes": 2384,
+            "file": "model_tmin_20261205.bin.gz",
+            "sha256": "1f53115a839abce0457603271aca227a34f5b5ecc09e78f40697692adcac1c47"
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "tmax": {
+            "bytes": 2352,
+            "file": "model_tmax_20261206.bin.gz",
+            "sha256": "64aac39093baa5496d5e9833172f8453c9c44681a9eae2ba955ed89c5b37124e"
+          },
+          "tmin": {
+            "bytes": 2394,
+            "file": "model_tmin_20261206.bin.gz",
+            "sha256": "ac8fda856bc09267cc21b3393acdcc717668398b63eaddccd8a607c42693f1e9"
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "tmax": {
+            "bytes": 2390,
+            "file": "model_tmax_20261207.bin.gz",
+            "sha256": "5d6d933f7c961323814cb1bea576b86203ea8718f8292611ecefa0d249770f6a"
+          },
+          "tmin": {
+            "bytes": 2392,
+            "file": "model_tmin_20261207.bin.gz",
+            "sha256": "f207ab81f65fa37b40fdf52b4eb199e8c0c34cd451ab380fbc6a348915711f6c"
+          }
+        },
+        {
+          "date": "2026-12-08",
+          "tmax": {
+            "bytes": 2408,
+            "file": "model_tmax_20261208.bin.gz",
+            "sha256": "336dcef8da266a9edb2f98706150dd1ae8ae936d553917f69817d778346961e4"
+          },
+          "tmin": {
+            "bytes": 2443,
+            "file": "model_tmin_20261208.bin.gz",
+            "sha256": "daa8bbe3133dee2ba4d75f0598929faf0ddd61faaaf3c5034b1acd745b7a1941"
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "tmax": {
+            "bytes": 2435,
+            "file": "model_tmax_20261209.bin.gz",
+            "sha256": "5bbc8c1cbe6b885b577399e9eb426ec92e670c179ee6a8e9e4efb1a2eb3e698a"
+          },
+          "tmin": {
+            "bytes": 2392,
+            "file": "model_tmin_20261209.bin.gz",
+            "sha256": "e0d5dbe43b55ff32a265d4c4ecb52c05764795b2221d6463533b8483e75cbdaf"
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "tmax": {
+            "bytes": 2455,
+            "file": "model_tmax_20261210.bin.gz",
+            "sha256": "fc4131e19617a0525de66c2fa54103066bd1c55e1f20dd605b24e40026fbd988"
+          },
+          "tmin": {
+            "bytes": 2493,
+            "file": "model_tmin_20261210.bin.gz",
+            "sha256": "2596f7ce4c2e6b508c75d9e0ea382034cf6df325072f0fb5b1389d8095a2fe92"
+          }
+        },
+        {
+          "date": "2026-12-11",
+          "tmax": {
+            "bytes": 2500,
+            "file": "model_tmax_20261211.bin.gz",
+            "sha256": "c36689754e2044a461dca5c746a30be5dcb80811f6b7eb990e3a67d45ee825cc"
+          },
+          "tmin": {
+            "bytes": 2550,
+            "file": "model_tmin_20261211.bin.gz",
+            "sha256": "d50c18632ea8768a587f268ed00b304b83fbedc5d8197b546b8445c0a8a9da43"
+          }
+        }
+      ],
+      "east": 17.218773,
+      "height": 48,
+      "north": 49.1,
+      "south": 45.596024,
+      "west": 5.9,
+      "width": 105
+    }
+  },
+  "soil": {
+    "built": "2026-12-12T02:56:30+00:00",
+    "days": [
+      {
+        "bytes": 5875,
+        "cells": 9095,
+        "date": "2026-11-07",
+        "file": "soil_20261107.bin.gz",
+        "mean": 0.327,
+        "sha256": "4280a6562df037d15c9ac9f3c6e7d4d4a9403abe005ee9b454f1166f8afaf17c"
+      },
+      {
+        "bytes": 5865,
+        "cells": 9095,
+        "date": "2026-11-08",
+        "file": "soil_20261108.bin.gz",
+        "mean": 0.3256,
+        "sha256": "e3a88d85db915080eb1c800dca8961751d43418bb5681d1c8f9a2f6e0c996b06"
+      },
+      {
+        "bytes": 5901,
+        "cells": 9095,
+        "date": "2026-11-09",
+        "file": "soil_20261109.bin.gz",
+        "mean": 0.3245,
+        "sha256": "782c316934e9095113eb55e9113c39ad5912381da44b8dd510e2c92556c625ce"
+      },
+      {
+        "bytes": 5919,
+        "cells": 9095,
+        "date": "2026-11-10",
+        "file": "soil_20261110.bin.gz",
+        "mean": 0.3294,
+        "sha256": "8a0f876a1c53fe477b1a969781ebbdf90d1d61ac8e6f50a5b82fd9a17011519d"
+      },
+      {
+        "bytes": 5949,
+        "cells": 9095,
+        "date": "2026-11-11",
+        "file": "soil_20261111.bin.gz",
+        "mean": 0.335,
+        "sha256": "4d90d6b00b4f3ee03234b1f85c3ad17503cff4520a1e71165668b2d7b7a4dd80"
+      },
+      {
+        "bytes": 5917,
+        "cells": 9095,
+        "date": "2026-11-12",
+        "file": "soil_20261112.bin.gz",
+        "mean": 0.3441,
+        "sha256": "4c18f5761a344bd838b86138d4987e8e2664d18130c424c6a22136bd7139d7a6"
+      },
+      {
+        "bytes": 5748,
+        "cells": 9095,
+        "date": "2026-11-13",
+        "file": "soil_20261113.bin.gz",
+        "mean": 0.3526,
+        "sha256": "a791d8775a916a37c65a9ed45224ad5d202b1543daad285f14417dc5c44eeda6"
+      },
+      {
+        "bytes": 5696,
+        "cells": 9095,
+        "date": "2026-11-14",
+        "file": "soil_20261114.bin.gz",
+        "mean": 0.348,
+        "sha256": "a359e3f372f16160a24cfc3cd8d1cbcd1bc4cd8a527731bcce0246d80df5c981"
+      },
+      {
+        "bytes": 5685,
+        "cells": 9095,
+        "date": "2026-11-15",
+        "file": "soil_20261115.bin.gz",
+        "mean": 0.3445,
+        "sha256": "f940e555e55602b5294e61c71a66b5042fc2bdee2b7000f7ce48ace3e1d904d0"
+      },
+      {
+        "bytes": 5753,
+        "cells": 9095,
+        "date": "2026-11-16",
+        "file": "soil_20261116.bin.gz",
+        "mean": 0.3479,
+        "sha256": "4fdb4112d576dd8746aed7cefcbef2bfc06dbdd4a5eb90457faa4d1080dfdcc2"
+      },
+      {
+        "bytes": 5744,
+        "cells": 9095,
+        "date": "2026-11-17",
+        "file": "soil_20261117.bin.gz",
+        "mean": 0.3642,
+        "sha256": "97a391f455f3a38519270b2ee26a5a4738574820330f27ccedc9e84c246974ef"
+      },
+      {
+        "bytes": 5610,
+        "cells": 9095,
+        "date": "2026-11-18",
+        "file": "soil_20261118.bin.gz",
+        "mean": 0.3793,
+        "sha256": "6278b6bcc3a747170f5de82ffb9a7ba1757d3244227f6f502ae67e563c016e14"
+      },
+      {
+        "bytes": 5507,
+        "cells": 9095,
+        "date": "2026-11-19",
+        "file": "soil_20261119.bin.gz",
+        "mean": 0.384,
+        "sha256": "7e101e6227296e852af8eec42f3ae8cb4e87ed1d46362a36aef4c944bbb7ba92"
+      },
+      {
+        "bytes": 5372,
+        "cells": 9095,
+        "date": "2026-11-20",
+        "file": "soil_20261120.bin.gz",
+        "mean": 0.3899,
+        "sha256": "02e5522bc7bcb3fd73ef741eea26b60f85685317f5b9f046d0f02304400569aa"
+      },
+      {
+        "bytes": 5292,
+        "cells": 9095,
+        "date": "2026-11-21",
+        "file": "soil_20261121.bin.gz",
+        "mean": 0.386,
+        "sha256": "c817da48caf0a0d17c19f43bc17b414656e042e86b9dce58648caedf0225e44f"
+      },
+      {
+        "bytes": 5276,
+        "cells": 9095,
+        "date": "2026-11-22",
+        "file": "soil_20261122.bin.gz",
+        "mean": 0.3801,
+        "sha256": "b24f2141c799ea2f2628dfabc782081b574883ea75d6e49d441baa51246a2d7e"
+      },
+      {
+        "bytes": 5265,
+        "cells": 9095,
+        "date": "2026-11-23",
+        "file": "soil_20261123.bin.gz",
+        "mean": 0.3767,
+        "sha256": "0c1fb9fc6c9dd21e3432e4a50d641ada4923f25c04432d6d572ec074ad44823f"
+      },
+      {
+        "bytes": 5283,
+        "cells": 9095,
+        "date": "2026-11-24",
+        "file": "soil_20261124.bin.gz",
+        "mean": 0.371,
+        "sha256": "5b8f5834b38b483d7848d87d1c502be63cec601f82104ebc1475d32417df0f02"
+      },
+      {
+        "bytes": 5321,
+        "cells": 9095,
+        "date": "2026-11-25",
+        "file": "soil_20261125.bin.gz",
+        "mean": 0.3674,
+        "sha256": "dd936d6ff0e3f4221c01ce87c1685945b5713ae331d2649fa00fa2a39a0fc2d9"
+      },
+      {
+        "bytes": 5330,
+        "cells": 9095,
+        "date": "2026-11-26",
+        "file": "soil_20261126.bin.gz",
+        "mean": 0.3657,
+        "sha256": "2fc39197f85969b94efd9d6ad18ca78f0f10c58cf2a599ac3fb5c48feb97de66"
+      },
+      {
+        "bytes": 5345,
+        "cells": 9095,
+        "date": "2026-11-27",
+        "file": "soil_20261127.bin.gz",
+        "mean": 0.3619,
+        "sha256": "89b52211221fc5efc5787aed070c4653d1b9ac70652131137d39914e77e4bd9c"
+      },
+      {
+        "bytes": 5377,
+        "cells": 9095,
+        "date": "2026-11-28",
+        "file": "soil_20261128.bin.gz",
+        "mean": 0.3582,
+        "sha256": "c65ec7db459958ce0895175b76d28ae31f9abe5738ab9aea9196579f13ca0487"
+      },
+      {
+        "bytes": 5397,
+        "cells": 9095,
+        "date": "2026-11-29",
+        "file": "soil_20261129.bin.gz",
+        "mean": 0.3554,
+        "sha256": "d0362602347127422dc53019274a761996c14e637edc9febeda5075520b31fec"
+      },
+      {
+        "bytes": 5424,
+        "cells": 9095,
+        "date": "2026-11-30",
+        "file": "soil_20261130.bin.gz",
+        "mean": 0.3547,
+        "sha256": "97d09a523fdddcabf1cf27094e6b9e1a3e136d0b467ef278afb473303be7a2c0"
+      },
+      {
+        "bytes": 5429,
+        "cells": 9095,
+        "date": "2026-12-01",
+        "file": "soil_20261201.bin.gz",
+        "mean": 0.3531,
+        "sha256": "3bc68b1a13aae0f00ba9e82301eebda9a7783f4c924d64be387e4fea1ed703d9"
+      },
+      {
+        "bytes": 5440,
+        "cells": 9095,
+        "date": "2026-12-02",
+        "file": "soil_20261202.bin.gz",
+        "mean": 0.3513,
+        "sha256": "99856249643e32e401b7949ca28f0925793117a6fea20cf431684a7a43541888"
+      },
+      {
+        "bytes": 5475,
+        "cells": 9095,
+        "date": "2026-12-03",
+        "file": "soil_20261203.bin.gz",
+        "mean": 0.3502,
+        "sha256": "0e27694dcdd760b2a6009e3418e921716e56fee811d1a61d455c044858bb4260"
+      },
+      {
+        "bytes": 5492,
+        "cells": 9095,
+        "date": "2026-12-04",
+        "file": "soil_20261204.bin.gz",
+        "mean": 0.3499,
+        "sha256": "1ca282be24ac3babe2153adb6ab12e5ccad135107b047876fab39d33825a1b80"
+      },
+      {
+        "bytes": 5523,
+        "cells": 9095,
+        "date": "2026-12-05",
+        "file": "soil_20261205.bin.gz",
+        "mean": 0.3488,
+        "sha256": "afb18e1d22983cf27d1c397f61a3f40d7b61f5fe2c422030746f3a114655da93"
+      },
+      {
+        "bytes": 5511,
+        "cells": 9095,
+        "date": "2026-12-06",
+        "file": "soil_20261206.bin.gz",
+        "mean": 0.3474,
+        "sha256": "778911bf006fdcd9ab28b51dfe950349447b9b290a280a78da7b4ff986ffed12"
+      }
+    ],
+    "east": 17.25,
+    "encoding": {
+      "no_data": 255,
+      "step": 0.003
+    },
+    "fetched": [
+      "2026-12-06"
+    ],
+    "height": 96,
+    "instrument": "ghcr.io/open-meteo/open-meteo@sha256:bf94e8b39761b59a91bd04bb926b3834cad00eaf71f1aa64b2fd17fbe987846a",
+    "licence": "Copernicus licence (C3S), Open-Meteo CC BY 4.0",
+    "newest": "2026-12-06",
+    "north": 55.15,
+    "points": 9764,
+    "source": "Copernicus ERA5-Land via Open-Meteo, soil_moisture_7_to_28cm_mean",
+    "south": 45.55,
+    "step_deg": 0.1,
+    "unit": "m3/m3",
+    "west": 5.75,
+    "width": 115
+  },
+  "weather": {
+    "bytes": 239619,
+    "days": [
+      "2026-10-29",
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25"
+    ],
+    "file": "weather_stations.json.gz",
+    "model_points": 3943,
+    "skipped": 112,
+    "soil": 319,
+    "stations": 464
+  }
+}
